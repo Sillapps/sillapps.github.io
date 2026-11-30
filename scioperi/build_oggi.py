@@ -41,6 +41,9 @@ SOURCE_URL = "https://www.mit.gov.it/calendario-scioperi"
 PLAY_URL: str | None = "https://play.google.com/store/apps/details?id=com.sillapps.scioperi&referrer=utm_source%3Dsillapps.com%26utm_medium%3Dwebsite"
 APP_STORE_ID = "6822546328"
 APP_STORE_URL = f"https://apps.apple.com/it/app/id{APP_STORE_ID}"
+# Sito completo (città, aziende, date, storico), dépôt Sillapps/sillapps-web-scioperi.
+FULL_SITE_URL = "https://scioperi.sillapps.com/"
+FULL_SITE_LINE = f'Scioperi per città, azienda e data, con lo storico dei mesi passati: <a href="{FULL_SITE_URL}">scioperi.sillapps.com</a>.'
 ROME = ZoneInfo("Europe/Rome")
 OUT = Path(__file__).resolve().parent / "index.html"
 STALE_AFTER = dt.timedelta(hours=36)
@@ -380,7 +383,8 @@ def build(strikes: list[dict], list_date: dt.date | None, today: dt.date, unavai
       {section("oggi", "Oggi, " + long_date(today), t, "Nessuno sciopero in elenco per oggi.")}
       {section("domani", "Domani, " + long_date(tomorrow), tm, "Nessuno sciopero in elenco per domani.")}
       {section("settimana", "Nei prossimi giorni", week, "Nessuno sciopero in elenco nei prossimi 7 giorni.")}
-      {section("dopo", "Più avanti", later, "Nessun altro sciopero in elenco.")}"""
+      {section("dopo", "Più avanti", later, "Nessun altro sciopero in elenco.")}
+      <p>{FULL_SITE_LINE}</p>"""
     return f"""<!doctype html>
 <html lang="it" data-app="scioperi">
   <head>
