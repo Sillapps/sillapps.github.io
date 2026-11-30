@@ -9,6 +9,7 @@ the app repos (`~/Developer/sillapps-*`) keep no copy, they point here (their `C
 These URLs are used outside the site: keep them exactly where they are.
 
 - `app-ads.txt`: authorized sellers for AdMob (`google.com, pub-9295141541441834, DIRECT, f08c47fec0942fa0`), must stay at https://sillapps.com/app-ads.txt.
+- `ads.txt`: same line, for AdSense (site `sillapps.com` added on 2026-11-30 so the data sites `carburants`, `scioperi` and `energie.sillapps.com` can show ads). It validates the domain only: sillapps.com itself loads no ad code.
 - `google13ee2aa53b0a0847.html`: Search Console verification. `robots.txt`, `sitemap.xml` (add every new page).
 - `<app>/privacy.html` (and `privacidad.html`): privacy policy URLs declared in the Play Console.
 - Data read by installed apps: `placa-hoy/rules.json`, `placa-hoy/rules-v2.json`, `beneficios/calendars.json`, and the calendar feeds `beneficios/agenda/**/*.ics` that iPhones subscribe to (written by `tool/build_calendars.py` of sillapps-beneficios).
