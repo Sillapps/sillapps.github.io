@@ -29,7 +29,11 @@
       var q = new URLSearchParams(location.search);
       var source = q.get('s') || (/Instagram/i.test(ua) ? 'instagram' : /musical_ly|BytedanceWebview|TikTok/i.test(ua) ? 'tiktok'
         : /YouTube/i.test(ua) ? 'youtube' : /FBAN|FBAV/i.test(ua) ? 'facebook' : 'web');
-      var referrer = encodeURIComponent('utm_source=' + source + '&utm_medium=bio&utm_campaign=social');
+      // Links sent to curators by e-mail carry ?s=cur-<name>: counted apart
+      // from the bios in the Play Console acquisition reports.
+      var curator = /^cur-/.test(source);
+      var referrer = encodeURIComponent('utm_source=' + source + (curator ? '&utm_medium=email&utm_campaign=curators'
+        : '&utm_medium=bio&utm_campaign=social'));
       var play = 'https://play.google.com/store/apps/details?id=com.sillapps.fusecore&referrer=' + referrer;
       var appStore = 'https://apps.apple.com/app/id6822546292';
       var page = '/fusecore/';
