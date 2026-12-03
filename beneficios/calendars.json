@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026120101,
- "published": "2026-12-01",
+ "version": 2026120301,
+ "published": "2026-12-03",
  "countries": [
   {
    "code": "BR",
@@ -33,12 +33,12 @@
      "calendars": [
       {
        "id": "br_bolsa_familia_2026",
-       "source_url": "https://www.caixa.gov.br/programas-sociais/bolsa-familia/Paginas/default.aspx",
-       "source_title": "Calendário de pagamento Bolsa Família 2026 (Caixa)",
-       "published": "2026-10-19",
+       "source_url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pagamento-antecipado-para-10-de-dezembro",
+       "source_title": "Bolsa Família terá pagamento antecipado para 10 de dezembro (MDS)",
+       "published": "2026-12-02",
        "valid_from": "2026-10-01",
        "valid_to": "2026-12-23",
-       "last_verified": "2026-11-06",
+       "last_verified": "2026-12-03",
        "status": "official",
        "payments": [
         {
@@ -78,21 +78,22 @@
          "label": "Dezembro",
          "by_key": {
           "1": "2026-12-10",
-          "2": "2026-12-11",
-          "3": "2026-12-14",
-          "4": "2026-12-14",
-          "5": "2026-12-14",
-          "6": "2026-12-14",
-          "7": "2026-12-14",
-          "8": "2026-12-14",
-          "9": "2026-12-14",
-          "0": "2026-12-14"
+          "2": "2026-12-10",
+          "3": "2026-12-10",
+          "4": "2026-12-10",
+          "5": "2026-12-10",
+          "6": "2026-12-10",
+          "7": "2026-12-10",
+          "8": "2026-12-10",
+          "9": "2026-12-10",
+          "0": "2026-12-10"
          }
         }
        ],
        "notes": [
         "A data depende do último dígito do NIS do responsável familiar, impresso no cartão.",
-        "De outubro a dezembro de 2026 o calendário é unificado (medida do MDS por causa do El Niño, anunciada em 19/10/2026): NIS final 1 no primeiro dia, final 2 no segundo dia e finais 3 a 9 e 0 juntos no terceiro dia.",
+        "Em outubro e novembro de 2026 o calendário foi unificado (medida do MDS por causa do El Niño, anunciada em 19/10/2026): NIS final 1 no primeiro dia, final 2 no segundo dia e finais 3 a 9 e 0 juntos no terceiro dia.",
+        "Em dezembro de 2026 o pagamento é antecipado e unificado: todas as famílias podem movimentar o valor a partir de 10/12, qualquer que seja o final do NIS (MDS, 02/12/2026).",
         "Em municípios com situação de emergência ou calamidade pública reconhecida pelo Governo Federal, o pagamento pode ser unificado no primeiro dia do calendário do mês.",
         "Confira data e valor no app Bolsa Família ou Caixa Tem. Dúvidas: Disque Social 121 ou Caixa 111."
        ]
