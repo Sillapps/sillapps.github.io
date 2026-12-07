@@ -464,6 +464,7 @@ def city_page(rules: dict, city: dict, country: dict, slug: str,
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f1efea" />
+    <meta name="apple-itunes-app" content="app-id=6822545708" />
     <title>{e(title)}</title>
     <meta name="description" content="{e(desc)}" />
     <link rel="canonical" href="{e(url)}" />
