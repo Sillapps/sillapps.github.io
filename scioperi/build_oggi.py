@@ -396,13 +396,16 @@ def build(strikes: list[dict], list_date: dt.date | None, today: dt.date, unavai
     <meta name="description" content="{e(desc)}" />
     <link rel="canonical" href="https://sillapps.com/scioperi/" />
     <link rel="icon" type="image/png" href="/scioperi/icon-192.png" />
+    <link rel="apple-touch-icon" href="/scioperi/icon-192.png" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sillapps" />
     <meta property="og:locale" content="it_IT" />
     <meta property="og:title" content="{e(title)}" />
     <meta property="og:description" content="{e(desc)}" />
     <meta property="og:url" content="https://sillapps.com/scioperi/" />
-    <meta property="og:image" content="https://sillapps.com/scioperi/og.png" />
+    <meta property="og:image" content="https://sillapps.com/scioperi/og.png?v=20261207" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     {ld_html}
     <link rel="stylesheet" href="/fonts/fonts.css?v=20261026-3" />
