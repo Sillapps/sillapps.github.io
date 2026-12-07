@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026120701,
+ "version": 2026120702,
  "published": "2026-12-07",
  "countries": [
   {
@@ -29,7 +29,7 @@
       "9",
       "0"
      ],
-     "official_url": "https://www.caixa.gov.br/programas-sociais/bolsa-familia/Paginas/default.aspx",
+     "official_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia",
      "calendars": [
       {
        "id": "br_bolsa_familia_2026",
@@ -956,7 +956,7 @@
      "summary": "Vales-recarga liberados todo dia 10.",
      "key": "none",
      "key_values": [],
-     "official_url": "https://www.caixa.gov.br/programas-sociais/programa-gas-do-povo/Paginas/default.aspx",
+     "official_url": "https://www.gov.br/pt-br/servicos/programa-gas-do-povo",
      "calendars": [
       {
        "id": "br_gas_do_povo_2026",
