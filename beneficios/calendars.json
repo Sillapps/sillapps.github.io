@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026120702,
- "published": "2026-12-07",
+ "version": 2026120801,
+ "published": "2026-12-08",
  "countries": [
   {
    "code": "BR",
@@ -1602,67 +1602,60 @@
      "official_url": "https://www.programasparaelbienestar.gob.mx/programas/jovenes/beca-benito-juarez/",
      "calendars": [
       {
-       "id": "mx_beca_benito_juarez_2026_sep_oct",
-       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/becas-benito-juarez-jovenes-escribiendo-el-futuro-y-gertrudis-bocanegra-pagos-del-19-al-30-de-octubre/",
-       "source_title": "Becas Benito Juárez, Jóvenes Escribiendo el Futuro y Gertrudis Bocanegra: pagos del 19 al 30 de octubre",
-       "published": "2026-10-19",
-       "valid_from": "2026-09-01",
-       "valid_to": "2026-10-31",
-       "last_verified": "2026-10-20",
+       "id": "mx_beca_benito_juarez_2026_nov_dic",
+       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/este-es-el-calendario-de-pagos-en-diciembre-para-las-becas-bienestar-de-nivel-medio-superior-y-superior/",
+       "source_title": "Este es el calendario de pagos en diciembre para las Becas Bienestar de nivel medio superior y superior",
+       "published": "2026-12-07",
+       "valid_from": "2026-11-01",
+       "valid_to": "2026-12-31",
+       "last_verified": "2026-12-08",
        "status": "official",
        "payments": [
         {
-         "period": "2026-10",
-         "label": "Bimestre septiembre-octubre (pago en octubre)",
+         "period": "2026-12",
+         "label": "Bimestre noviembre-diciembre (pago en diciembre)",
          "by_key": {
-          "A": "2026-10-19",
-          "B": "2026-10-19",
-          "C": "2026-10-20",
-          "D": "2026-10-21",
-          "E": "2026-10-21",
-          "F": "2026-10-21",
-          "G": "2026-10-22",
-          "H": "2026-10-23",
-          "I": "2026-10-23",
-          "J": "2026-10-23",
-          "K": "2026-10-23",
-          "L": "2026-10-23",
-          "M": "2026-10-26",
-          "N": "2026-10-27",
-          "Ñ": "2026-10-27",
-          "O": "2026-10-27",
-          "P": "2026-10-27",
-          "Q": "2026-10-27",
-          "R": "2026-10-28",
-          "S": "2026-10-29",
-          "T": "2026-10-30",
-          "U": "2026-10-30",
-          "V": "2026-10-30",
-          "W": "2026-10-30",
-          "X": "2026-10-30",
-          "Y": "2026-10-30",
-          "Z": "2026-10-30"
+          "A": "2026-12-07",
+          "B": "2026-12-07",
+          "C": "2026-12-07",
+          "D": "2026-12-08",
+          "E": "2026-12-08",
+          "F": "2026-12-08",
+          "G": "2026-12-08",
+          "H": "2026-12-09",
+          "I": "2026-12-09",
+          "J": "2026-12-09",
+          "K": "2026-12-09",
+          "L": "2026-12-09",
+          "M": "2026-12-10",
+          "N": "2026-12-10",
+          "Ñ": "2026-12-10",
+          "O": "2026-12-10",
+          "P": "2026-12-11",
+          "Q": "2026-12-11",
+          "R": "2026-12-11",
+          "S": "2026-12-14",
+          "T": "2026-12-14",
+          "U": "2026-12-14",
+          "V": "2026-12-14",
+          "W": "2026-12-14",
+          "X": "2026-12-14",
+          "Y": "2026-12-14",
+          "Z": "2026-12-14"
          }
         }
        ],
        "notes": [
         "El depósito llega a la tarjeta del Banco del Bienestar; los pagos son escalonados y se depositan a partir de la fecha del calendario, ten paciencia.",
         "La letra es la inicial del primer apellido de la o el titular de la tarjeta.",
-        "Primer bimestre del ciclo escolar 2026-2027."
+        "Segundo bimestre del ciclo escolar 2026-2027. Calendario para becarios que ya recibieron pagos antes."
        ]
       }
      ],
      "notes": [],
      "next_label": "",
      "day_note": "",
-     "pending": [
-      {
-       "period": "2026-11",
-       "label": "Bimestre noviembre-diciembre",
-       "expected": "En 2025 el calendario del bimestre noviembre-diciembre se publicó el 1 de diciembre.",
-       "months": 2
-      }
-     ]
+     "pending": []
     },
     {
      "id": "mx_beca_jovenes_escribiendo_el_futuro",
@@ -1703,67 +1696,60 @@
      "official_url": "https://www.programasparaelbienestar.gob.mx/programas/jovenes/beca-jovenes-escribiendo-el-futuro/",
      "calendars": [
       {
-       "id": "mx_beca_jovenes_escribiendo_el_futuro_2026_sep_oct",
-       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/becas-benito-juarez-jovenes-escribiendo-el-futuro-y-gertrudis-bocanegra-pagos-del-19-al-30-de-octubre/",
-       "source_title": "Becas Benito Juárez, Jóvenes Escribiendo el Futuro y Gertrudis Bocanegra: pagos del 19 al 30 de octubre",
-       "published": "2026-10-19",
-       "valid_from": "2026-09-01",
-       "valid_to": "2026-10-31",
-       "last_verified": "2026-10-20",
+       "id": "mx_beca_jovenes_escribiendo_el_futuro_2026_nov_dic",
+       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/este-es-el-calendario-de-pagos-en-diciembre-para-las-becas-bienestar-de-nivel-medio-superior-y-superior/",
+       "source_title": "Este es el calendario de pagos en diciembre para las Becas Bienestar de nivel medio superior y superior",
+       "published": "2026-12-07",
+       "valid_from": "2026-11-01",
+       "valid_to": "2026-12-31",
+       "last_verified": "2026-12-08",
        "status": "official",
        "payments": [
         {
-         "period": "2026-10",
-         "label": "Bimestre septiembre-octubre (pago en octubre)",
+         "period": "2026-12",
+         "label": "Bimestre noviembre-diciembre (pago en diciembre)",
          "by_key": {
-          "A": "2026-10-19",
-          "B": "2026-10-19",
-          "C": "2026-10-20",
-          "D": "2026-10-21",
-          "E": "2026-10-21",
-          "F": "2026-10-21",
-          "G": "2026-10-22",
-          "H": "2026-10-23",
-          "I": "2026-10-23",
-          "J": "2026-10-23",
-          "K": "2026-10-23",
-          "L": "2026-10-23",
-          "M": "2026-10-26",
-          "N": "2026-10-27",
-          "Ñ": "2026-10-27",
-          "O": "2026-10-27",
-          "P": "2026-10-27",
-          "Q": "2026-10-27",
-          "R": "2026-10-28",
-          "S": "2026-10-29",
-          "T": "2026-10-30",
-          "U": "2026-10-30",
-          "V": "2026-10-30",
-          "W": "2026-10-30",
-          "X": "2026-10-30",
-          "Y": "2026-10-30",
-          "Z": "2026-10-30"
+          "A": "2026-12-07",
+          "B": "2026-12-07",
+          "C": "2026-12-07",
+          "D": "2026-12-08",
+          "E": "2026-12-08",
+          "F": "2026-12-08",
+          "G": "2026-12-08",
+          "H": "2026-12-09",
+          "I": "2026-12-09",
+          "J": "2026-12-09",
+          "K": "2026-12-09",
+          "L": "2026-12-09",
+          "M": "2026-12-10",
+          "N": "2026-12-10",
+          "Ñ": "2026-12-10",
+          "O": "2026-12-10",
+          "P": "2026-12-11",
+          "Q": "2026-12-11",
+          "R": "2026-12-11",
+          "S": "2026-12-14",
+          "T": "2026-12-14",
+          "U": "2026-12-14",
+          "V": "2026-12-14",
+          "W": "2026-12-14",
+          "X": "2026-12-14",
+          "Y": "2026-12-14",
+          "Z": "2026-12-14"
          }
         }
        ],
        "notes": [
         "El depósito llega a la tarjeta del Banco del Bienestar; los pagos son escalonados y se depositan a partir de la fecha del calendario, ten paciencia.",
         "La letra es la inicial del primer apellido de la o el titular de la tarjeta.",
-        "Primer bimestre del ciclo escolar 2026-2027."
+        "Segundo bimestre del ciclo escolar 2026-2027. Calendario para becarios que ya recibieron pagos antes."
        ]
       }
      ],
      "notes": [],
      "next_label": "",
      "day_note": "",
-     "pending": [
-      {
-       "period": "2026-11",
-       "label": "Bimestre noviembre-diciembre",
-       "expected": "En 2025 el calendario del bimestre noviembre-diciembre se publicó el 1 de diciembre.",
-       "months": 2
-      }
-     ]
+     "pending": []
     },
     {
      "id": "mx_beca_gertrudis_bocanegra",
@@ -1804,53 +1790,53 @@
      "official_url": "https://www.programasparaelbienestar.gob.mx/programas/jovenes/beca-gertrudis-bocanegra/",
      "calendars": [
       {
-       "id": "mx_beca_gertrudis_bocanegra_2026_sep_oct",
-       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/becas-benito-juarez-jovenes-escribiendo-el-futuro-y-gertrudis-bocanegra-pagos-del-19-al-30-de-octubre/",
-       "source_title": "Becas Benito Juárez, Jóvenes Escribiendo el Futuro y Gertrudis Bocanegra: pagos del 19 al 30 de octubre",
-       "published": "2026-10-19",
-       "valid_from": "2026-09-01",
-       "valid_to": "2026-10-31",
-       "last_verified": "2026-10-20",
+       "id": "mx_beca_gertrudis_bocanegra_2026_nov_dic",
+       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/este-es-el-calendario-de-pagos-en-diciembre-para-las-becas-bienestar-de-nivel-medio-superior-y-superior/",
+       "source_title": "Este es el calendario de pagos en diciembre para las Becas Bienestar de nivel medio superior y superior",
+       "published": "2026-12-07",
+       "valid_from": "2026-11-01",
+       "valid_to": "2026-12-31",
+       "last_verified": "2026-12-08",
        "status": "official",
        "payments": [
         {
-         "period": "2026-10",
-         "label": "Bimestre septiembre-octubre (pago en octubre)",
+         "period": "2026-12",
+         "label": "Bimestre noviembre-diciembre (pago en diciembre)",
          "by_key": {
-          "A": "2026-10-19",
-          "B": "2026-10-19",
-          "C": "2026-10-20",
-          "D": "2026-10-21",
-          "E": "2026-10-21",
-          "F": "2026-10-21",
-          "G": "2026-10-22",
-          "H": "2026-10-23",
-          "I": "2026-10-23",
-          "J": "2026-10-23",
-          "K": "2026-10-23",
-          "L": "2026-10-23",
-          "M": "2026-10-26",
-          "N": "2026-10-27",
-          "Ñ": "2026-10-27",
-          "O": "2026-10-27",
-          "P": "2026-10-27",
-          "Q": "2026-10-27",
-          "R": "2026-10-28",
-          "S": "2026-10-29",
-          "T": "2026-10-30",
-          "U": "2026-10-30",
-          "V": "2026-10-30",
-          "W": "2026-10-30",
-          "X": "2026-10-30",
-          "Y": "2026-10-30",
-          "Z": "2026-10-30"
+          "A": "2026-12-07",
+          "B": "2026-12-07",
+          "C": "2026-12-07",
+          "D": "2026-12-08",
+          "E": "2026-12-08",
+          "F": "2026-12-08",
+          "G": "2026-12-08",
+          "H": "2026-12-09",
+          "I": "2026-12-09",
+          "J": "2026-12-09",
+          "K": "2026-12-09",
+          "L": "2026-12-09",
+          "M": "2026-12-10",
+          "N": "2026-12-10",
+          "Ñ": "2026-12-10",
+          "O": "2026-12-10",
+          "P": "2026-12-11",
+          "Q": "2026-12-11",
+          "R": "2026-12-11",
+          "S": "2026-12-14",
+          "T": "2026-12-14",
+          "U": "2026-12-14",
+          "V": "2026-12-14",
+          "W": "2026-12-14",
+          "X": "2026-12-14",
+          "Y": "2026-12-14",
+          "Z": "2026-12-14"
          }
         }
        ],
        "notes": [
         "El depósito llega a la tarjeta del Banco del Bienestar; los pagos son escalonados y se depositan a partir de la fecha del calendario, ten paciencia.",
         "La letra es la inicial del primer apellido de la o el titular de la tarjeta.",
-        "Primer bimestre del ciclo escolar 2026-2027.",
+        "Segundo bimestre del ciclo escolar 2026-2027. Calendario para becarios que ya recibieron pagos antes.",
         "Para estudiantes de educación superior de Michoacán, Campeche, Chiapas, Sonora y Zacatecas inscritos en instituciones susceptibles de atención."
        ]
       }
@@ -1858,14 +1844,7 @@
      "notes": [],
      "next_label": "",
      "day_note": "",
-     "pending": [
-      {
-       "period": "2026-11",
-       "label": "Bimestre noviembre-diciembre",
-       "expected": "En 2025 el calendario del bimestre noviembre-diciembre se publicó el 1 de diciembre.",
-       "months": 2
-      }
-     ]
+     "pending": []
     }
    ]
   },
