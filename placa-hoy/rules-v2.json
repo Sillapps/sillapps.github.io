@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published": "2026-12-07",
+ "published": "2026-12-10",
  "countries": [
   {
    "id": "CO",
@@ -764,16 +764,16 @@
      "type": "weekday"
     },
     {
-     "id": "cartagena-2026-temporada",
+     "id": "cartagena-2026-11-13dic",
      "kinds": [
       "car"
      ],
      "valid_from": "2026-12-11",
-     "valid_to": "2027-01-22",
-     "decree": "Decreto 0015 de 2026",
+     "valid_to": "2026-12-13",
+     "decree": "Decreto 0015 de 2026 y Decreto 0593 de 2026",
      "source_url": "https://cartagena.gov.co/noticias/conozca-el-nuevo-pico-placa-para-particulares-sus-rotaciones-durante-el-2026",
-     "last_verified": "2026-09-26",
-     "summary": "Temporada: lunes a viernes hábiles, todo el día (de 6:00 a 6:00 del día siguiente): lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0.",
+     "last_verified": "2026-12-10",
+     "summary": "Lunes a viernes hábiles, 7:00–9:00 y 18:00–20:00: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0.",
      "days": {
       "1": [
        1,
@@ -798,18 +798,115 @@
      },
      "hours": [
       [
-       "06:00",
-       "24:00"
+       "07:00",
+       "09:00"
+      ],
+      [
+       "18:00",
+       "20:00"
       ]
      ],
      "overnight_until": "06:00",
      "exempt_fuels": [
       "electric"
      ],
+     "type": "weekday"
+    },
+    {
+     "id": "cartagena-2026-d0593",
+     "kinds": [
+      "car"
+     ],
+     "valid_from": "2026-12-14",
+     "valid_to": "2027-01-15",
+     "decree": "Decreto 0593 de 2026 (temporada de fin de año) y Decreto 0015 de 2026",
+     "source_url": "https://cartagena.gov.co/noticias/conozca-el-nuevo-pico-placa-para-particulares-sus-rotaciones-durante-el-2026",
+     "last_verified": "2026-12-10",
+     "summary": "Lunes a viernes hábiles: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0. En 13 barrios (Centro, Getsemaní, San Diego, Bocagrande, Castillogrande, El Laguito, Manga, Crespo, El Cabrero, Marbella, Pie de la Popa, Pie del Cerro y El Espinal), de 6:00 a 6:00 del día siguiente; en el resto de la ciudad, 7:00–9:00 y 18:00–20:00.",
+     "days": {
+      "1": [
+       1,
+       2
+      ],
+      "2": [
+       3,
+       4
+      ],
+      "3": [
+       5,
+       6
+      ],
+      "4": [
+       7,
+       8
+      ],
+      "5": [
+       9,
+       0
+      ]
+     },
+     "hours": [
+      [
+       "07:00",
+       "09:00"
+      ],
+      [
+       "18:00",
+       "20:00"
+      ]
+     ],
+     "overnight_until": "06:00",
+     "exempt_fuels": [
+      "electric"
+     ],
+     "zone": "Toda la ciudad de 7:00 a 9:00 y de 18:00 a 20:00; en 13 barrios turísticos, todo el día.",
+     "zones": [
+      {
+       "name": "los barrios de la temporada",
+       "area": "Centro, Getsemaní, San Diego, Bocagrande, Castillogrande, El Laguito, Manga, Crespo, El Cabrero, Marbella, Pie de la Popa, Pie del Cerro y El Espinal",
+       "days": {
+        "1": [
+         1,
+         2
+        ],
+        "2": [
+         3,
+         4
+        ],
+        "3": [
+         5,
+         6
+        ],
+        "4": [
+         7,
+         8
+        ],
+        "5": [
+         9,
+         0
+        ]
+       },
+       "hours": [
+        [
+         "06:00",
+         "24:00"
+        ]
+       ]
+      }
+     ],
      "notes": [
-      "En temporada la restricción de cada día sigue hasta las 6:00 del día siguiente, también el sábado después del viernes."
+      "En esos 13 barrios la restricción de cada día sigue hasta las 6:00 del día siguiente, también el sábado después del viernes.",
+      "No aplica sábados, domingos ni festivos."
      ],
      "type": "weekday"
+    }
+   ],
+   "overrides": [
+    {
+     "date": "2026-12-11",
+     "action": "unconfirmed",
+     "note": "El Decreto 0593 movió la temporada al 14 de diciembre y no dice qué horario rige este viernes. Confírmalo con el DATT.",
+     "source_url": "https://cartagena.gov.co/noticias/conozca-el-nuevo-pico-placa-para-particulares-sus-rotaciones-durante-el-2026"
     }
    ]
   },
@@ -1770,5 +1867,5 @@
    ]
   }
  ],
- "version": 2026120701
+ "version": 2026121001
 }

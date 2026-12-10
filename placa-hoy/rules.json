@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "published": "2026-12-07",
+ "published": "2026-12-10",
  "countries": [
   {
    "id": "CO",
@@ -651,163 +651,6 @@
       "Vehículos a GNV modelo 2019 o posterior con certificado vigente están exentos (no se asume en la app).",
       "Vehículos matriculados o trasladados a Bucaramanga en 2026 están exentos de 9:00 a 17:00 por 12 meses.",
       "Floridablanca aplica la misma medida (Resolución 008 de 2026); Girón y Piedecuesta según prensa."
-     ],
-     "type": "weekday"
-    }
-   ]
-  },
-  {
-   "id": "cartagena",
-   "country": "CO",
-   "name": "Cartagena",
-   "region": "Bolívar",
-   "timezone": "America/Bogota",
-   "kinds": [
-    "car",
-    "moto"
-   ],
-   "periods": [
-    {
-     "id": "cartagena-2026-t3",
-     "kinds": [
-      "car"
-     ],
-     "valid_from": "2026-06-30",
-     "valid_to": "2026-10-04",
-     "decree": "Decreto 0015 de 2026",
-     "source_url": "https://cartagena.gov.co/noticias/conozca-el-nuevo-pico-placa-para-particulares-sus-rotaciones-durante-el-2026",
-     "last_verified": "2026-09-26",
-     "summary": "Lunes a viernes hábiles, 7:00–9:00 y 18:00–20:00: lunes 9 y 0, martes 1 y 2, miércoles 3 y 4, jueves 5 y 6, viernes 7 y 8.",
-     "days": {
-      "1": [
-       9,
-       0
-      ],
-      "2": [
-       1,
-       2
-      ],
-      "3": [
-       3,
-       4
-      ],
-      "4": [
-       5,
-       6
-      ],
-      "5": [
-       7,
-       8
-      ]
-     },
-     "hours": [
-      [
-       "07:00",
-       "09:00"
-      ],
-      [
-       "18:00",
-       "20:00"
-      ]
-     ],
-     "exempt_fuels": [
-      "electric"
-     ],
-     "type": "weekday"
-    },
-    {
-     "id": "cartagena-2026-t4",
-     "kinds": [
-      "car"
-     ],
-     "valid_from": "2026-10-05",
-     "valid_to": "2026-12-10",
-     "decree": "Decreto 0015 de 2026",
-     "source_url": "https://cartagena.gov.co/noticias/conozca-el-nuevo-pico-placa-para-particulares-sus-rotaciones-durante-el-2026",
-     "last_verified": "2026-09-26",
-     "summary": "Lunes a viernes hábiles, 7:00–9:00 y 18:00–20:00: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0.",
-     "days": {
-      "1": [
-       1,
-       2
-      ],
-      "2": [
-       3,
-       4
-      ],
-      "3": [
-       5,
-       6
-      ],
-      "4": [
-       7,
-       8
-      ],
-      "5": [
-       9,
-       0
-      ]
-     },
-     "hours": [
-      [
-       "07:00",
-       "09:00"
-      ],
-      [
-       "18:00",
-       "20:00"
-      ]
-     ],
-     "exempt_fuels": [
-      "electric"
-     ],
-     "type": "weekday"
-    },
-    {
-     "id": "cartagena-2026-temporada",
-     "kinds": [
-      "car"
-     ],
-     "valid_from": "2026-12-11",
-     "valid_to": "2027-01-22",
-     "decree": "Decreto 0015 de 2026",
-     "source_url": "https://cartagena.gov.co/noticias/conozca-el-nuevo-pico-placa-para-particulares-sus-rotaciones-durante-el-2026",
-     "last_verified": "2026-09-26",
-     "summary": "Temporada: lunes a viernes hábiles, todo el día (de 6:00 a 6:00 del día siguiente): lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0.",
-     "days": {
-      "1": [
-       1,
-       2
-      ],
-      "2": [
-       3,
-       4
-      ],
-      "3": [
-       5,
-       6
-      ],
-      "4": [
-       7,
-       8
-      ],
-      "5": [
-       9,
-       0
-      ]
-     },
-     "hours": [
-      [
-       "06:00",
-       "24:00"
-      ]
-     ],
-     "overnight_until": "06:00",
-     "exempt_fuels": [
-      "electric"
-     ],
-     "notes": [
-      "En temporada la restricción de cada día sigue hasta las 6:00 del día siguiente, también el sábado después del viernes."
      ],
      "type": "weekday"
     }
@@ -1551,5 +1394,5 @@
    ]
   }
  ],
- "version": 2026120701
+ "version": 2026121001
 }
