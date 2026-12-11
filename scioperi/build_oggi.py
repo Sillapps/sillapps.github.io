@@ -92,9 +92,11 @@ def parse_date(s: str | None) -> dt.date | None:
 
 # scioperi.mit.gov.it answers only from Italy since 2026-10-23, and GitHub
 # runners are not in Italy. The Cloudflare Worker "scioperi-relay" (account
-# sillapps.pro, placement AWS eu-south-1 = Milan) reads these two fixed URLs
-# and nothing else. fetch() tries the relay first, then the MIT directly (in
-# case the relay is down and the MIT opens up again).
+# sillapps.pro, placement AWS eu-south-1 = Milan) serves these two pages.
+# Since 2026-12-11 the MIT URLs answer 404: the relay rebuilds the same two
+# formats from the new list scioperi.mit.gov.it/scioperi (code and notes in
+# sillapps-strike-it/tools/relay). fetch() tries the relay first, then the MIT
+# directly (in case the relay is down).
 RELAY = {
     RSS_URL: "https://scioperi-relay.sillapps-pro.workers.dev/rss",
     NOTES_URL: "https://scioperi-relay.sillapps-pro.workers.dev/list",
