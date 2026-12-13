@@ -15,7 +15,7 @@
 <body>
   <main>
     <p>Opening the store…</p>
-    <p><a id="play" href="https://play.google.com/store/apps/details?id=com.sillapps.stelami">Google Play</a> · <a id="ios" href="https://apps.apple.com/app/id6837956085">App Store</a></p>
+    <p><a id="play" href="https://play.google.com/store/apps/details?id=com.sillapps.stelami">Google Play</a><span id="ios-link" hidden> · <a id="ios" href="https://apps.apple.com/app/id6837956085">App Store</a></span></p>
     <p><a href="/stelami/">About Stelami</a></p>
   </main>
   <script>
@@ -43,7 +43,10 @@
       } else if (iOS) {
         var done = false;
         var go = function (url) { if (!done) { done = true; location.href = url; } };
-        window.storeLookup = function (r) { go(r && r.resultCount > 0 ? appStore : page); };
+        window.storeLookup = function (r) {
+          if (r && r.resultCount > 0) document.getElementById('ios-link').hidden = false;
+          go(r && r.resultCount > 0 ? appStore : page);
+        };
         var s = document.createElement('script');
         s.src = 'https://itunes.apple.com/lookup?id=6837956085&callback=storeLookup';
         s.onerror = function () { go(page); };
