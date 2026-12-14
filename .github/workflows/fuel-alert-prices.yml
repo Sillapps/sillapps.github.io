@@ -1,0 +1,48 @@
+# Rebuilds Pompada's fuel price pages (sillapps.com/fuel-alert/turkiye/,
+# /thailand/, /malaysia/) from EPDK, PTT OR, Bangchak and data.gov.my, three
+# times a day (public repository: no minutes counted):
+#   03:40 UTC  06:40 Türkiye (EPDK is often down around midnight), 10:40
+#              Thailand (after the 05:00 change), 11:40 Malaysia
+#   11:40 UTC  afternoon in Türkiye, evening in Thailand and Malaysia
+#   15:40 UTC  18:40 Türkiye (tomorrow's declarations), 22:40 Thailand (after
+#              the evening announcement), 23:40 Malaysia (Wednesday's prices)
+# Commits only the pages whose prices changed, with their sitemap <lastmod>.
+# A source that fails leaves the pages online as they were; the job fails
+# (GitHub then e-mails the owner) only when a country's pages are older than
+# 36 hours (8 days for Malaysia).
+name: fuel-alert-prices
+on:
+  schedule:
+    - cron: "40 3,11,15 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fuel-alert-prices
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m unittest fuel-alert/test_build_pages.py
+      - id: build
+        run: python3 fuel-alert/build_pages.py
+        continue-on-error: true
+      - name: Commit if changed
+        run: |
+          [ -z "$(git status --porcelain -- fuel-alert sitemap.xml)" ] && exit 0
+          git config user.name "sillapps-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fuel-alert sitemap.xml
+          git commit -q -m "fuel-alert: prices of $(TZ=Europe/Istanbul date '+%F %H:%M') (Istanbul)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 10; done
+          exit 1
+      - if: steps.build.outcome == 'failure'
+        run: |
+          echo "A whole country could not be read: see the build step's log."
+          exit 1
