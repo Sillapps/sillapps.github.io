@@ -283,7 +283,7 @@ def summarize_tr(rows, fuel: str, today: dt.date) -> dict | None:
     if not current:
         return None
     prices = without_outliers([r[3] for r in current])
-    kept = sorted((r for r in current if r[3] in prices), key=lambda r: r[3])
+    kept = sorted((r for r in current if r[3] in prices), key=lambda r: (r[3], r[2]))
     firms = {r[2] for r in active}
     tomorrow = None
     if future and len({r[2] for r in future}) * 2 >= len(firms):
@@ -663,7 +663,7 @@ def tr_province_page(code: int, d: dict, today: dt.date) -> str:
     else:
         tomorrow = "Yarın için henüz yeni fiyat bildirilmedi."
     sellers = sorted(set(b["sellers"]) | set(m["sellers"]),
-                     key=lambda f: (m["sellers"].get(f, 1e9), b["sellers"].get(f, 1e9)))
+                     key=lambda f: (m["sellers"].get(f, 1e9), b["sellers"].get(f, 1e9), f))
     def cell(q: dict, f: str) -> str:
         return num_tr(q["sellers"][f]) if f in q["sellers"] else "-"
 
