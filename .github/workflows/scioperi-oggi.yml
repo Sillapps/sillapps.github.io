@@ -1,7 +1,9 @@
 # Rebuilds sillapps.com/scioperi/ (Scioperi Oggi) from the official MIT strike
 # list every hour. Commits only when the page changed (new list or new day),
 # with its sitemap <lastmod>. Also rebuilds the Placa Hoy city pages, which
-# change when a period ends.
+# change when a period ends, and the Dia do Pagamento calendar pages
+# (beneficios/build_pages.py), which change when beneficios/calendars.json is
+# published and when a payment day passes.
 # The script fails at most once a day, when the list has been unreadable
 # for more than 36 hours: GitHub then e-mails the owner.
 name: scioperi-oggi
@@ -27,17 +29,21 @@ jobs:
       # current and next ones only). The runner is on UTC: take the date of
       # the westernmost city (Mexico), so a period ends when its last day does.
       - run: python3 placa-hoy/build_pages.py --today "$(TZ=America/Mexico_City date +%F)"
+      # Brazil's date (the script's default): a payment day ends with the Brazilian day.
+      - run: python3 beneficios/build_pages.py
       - name: Commit if changed
         run: |
-          git diff --quiet -- scioperi/index.html placa-hoy && exit 0
+          git diff --quiet -- scioperi/index.html placa-hoy beneficios && exit 0
           git diff --quiet -- scioperi/index.html || python3 tools/sitemap_lastmod.py scioperi/index.html
           git config user.name "sillapps-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scioperi/index.html placa-hoy sitemap.xml
-          if git diff --cached --quiet -- scioperi/index.html; then
+          git add scioperi/index.html placa-hoy beneficios sitemap.xml
+          if ! git diff --cached --quiet -- scioperi/index.html; then
+            git commit -m "scioperi: page of $(TZ=Europe/Rome date +%F)"
+          elif ! git diff --cached --quiet -- placa-hoy; then
             git commit -m "placa-hoy: drop the periods that ended ($(TZ=America/Mexico_City date +%F))"
           else
-            git commit -m "scioperi: page of $(TZ=Europe/Rome date +%F)"
+            git commit -m "beneficios: calendar pages of $(TZ=America/Sao_Paulo date +%F)"
           fi
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 10; done
           exit 1

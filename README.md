@@ -44,6 +44,7 @@ top right of every page (`.app-mark`). Bump `?v=` on both stylesheet links when 
 
 ## Generated pages
 
+- `beneficios/<slug>/index.html` (Dia do Pagamento calendar pages): written by `beneficios/build_pages.py` from `beneficios/calendars.json`, rerun every hour by the same workflow (`scioperi-oggi.yml`), so they follow each new calendar and each payment day that passes. It also rewrites the `beneficios:pages` blocks of `beneficios/index.html` and `sitemap.xml`. Edit the script, not the HTML; slugs are permanent (`PUBLISHED_SLUGS` in `beneficios/test_build_pages.py`). Tests: `python3 -m unittest beneficios/test_build_pages.py`.
 - `scioperi/index.html`: rebuilt every hour by `scioperi/build_oggi.py` (`.github/workflows/scioperi-oggi.yml`). Edit the script, not the HTML. The MIT list answers only from Italy: the page and `push/scioperi.py` read it through the Cloudflare Worker `scioperi-relay` (account sillapps.pro, placement AWS eu-south-1 = Milan, two fixed URLs only), see `RELAY` in the script.
 - `placa-hoy/<city>/index.html`, the city list of `placa-hoy/index.html` and the city block of `sitemap.xml`: `python3 placa-hoy/build_pages.py` (also run every hour by the same workflow, which drops the periods that ended).
 - `<lastmod>` of the other `sitemap.xml` URLs: `python3 tools/sitemap_lastmod.py` after changing a page (date of the page's last commit, or today if uncommitted). Google only trusts `lastmod` when it is accurate.

@@ -2224,3 +2224,91 @@ html[data-app="choghadiya"] {
 [data-app="beneficios"] h1 {
   font-weight: 900;
 }
+
+/* Dia do Pagamento calendar pages (beneficios/build_pages.py). */
+[data-app="beneficios"] .bf-table {
+  font-variant-numeric: tabular-nums;
+}
+
+[data-app="beneficios"] .bf-table tbody th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Key column as narrow as its content ("Final 1", "Ñ"), so dates keep one line. */
+[data-app="beneficios"] .bf-table tr > :first-child {
+  width: 1%;
+  padding-right: 14px;
+}
+
+[data-app="beneficios"] .bf-long tr > :first-child {
+  width: 45%;
+}
+
+[data-app="beneficios"] .bf-long tbody th {
+  white-space: normal;
+}
+
+[data-app="beneficios"] .bf-program h3 {
+  margin: 18px 0 8px;
+  font-size: 1.02rem;
+}
+
+[data-app="beneficios"] .bf-period {
+  margin: 14px 0 4px;
+  font-size: 0.95rem;
+  color: var(--eyebrow);
+}
+
+[data-app="beneficios"] .bf-pending {
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border-left: 3px solid #b4602f;
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--muted);
+}
+
+[data-app="beneficios"] .bf-earlier {
+  margin: 6px 0 12px;
+}
+
+[data-app="beneficios"] .bf-earlier summary {
+  cursor: pointer;
+  color: var(--link);
+  font-weight: 600;
+  padding: 6px 0;
+}
+
+[data-app="beneficios"] .bf-notes {
+  margin: 0 0 12px;
+  padding-left: 1.2em;
+  color: var(--muted);
+}
+
+[data-app="beneficios"] .bf-notes li + li {
+  margin-top: 6px;
+}
+
+[data-app="beneficios"] .bf-source {
+  margin: 12px 0 0;
+  font-size: 0.88rem;
+  color: var(--faint);
+  overflow-wrap: anywhere;
+}
+
+[data-app="beneficios"] .bf-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+[data-app="beneficios"] .bf-list-title {
+  margin: 28px 0 0;
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  color: var(--title);
+  font-size: 1.5rem;
+}
