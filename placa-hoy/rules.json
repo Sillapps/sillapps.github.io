@@ -2060,73 +2060,6 @@
    ]
   },
   {
-   "id": "popayan",
-   "country": "CO",
-   "name": "Popayán",
-   "region": "Cauca",
-   "timezone": "America/Bogota",
-   "kinds": [
-    "car",
-    "moto"
-   ],
-   "periods": [
-    {
-     "id": "popayan-2026s2",
-     "kinds": [
-      "car",
-      "moto"
-     ],
-     "valid_from": "2026-07-06",
-     "valid_to": "2026-12-31",
-     "decree": "Decreto 20261000000355 de 2026 (9 de enero)",
-     "source_url": "https://www.popayan.gov.co/NuestraAlcaldia/Normatividad/Decreto_20261000000355_del_09_de_enero_2026.pdf",
-     "last_verified": "2026-09-28",
-     "summary": "Lunes a viernes hábiles, 7:00–20:00, carros y motos por el último dígito: lunes 9 y 0, martes 1 y 2, miércoles 3 y 4, jueves 5 y 6, viernes 7 y 8.",
-     "days": {
-      "1": [
-       9,
-       0
-      ],
-      "2": [
-       1,
-       2
-      ],
-      "3": [
-       3,
-       4
-      ],
-      "4": [
-       5,
-       6
-      ],
-      "5": [
-       7,
-       8
-      ]
-     },
-     "hours": [
-      [
-       "07:00",
-       "20:00"
-      ]
-     ],
-     "exempt_fuels": [
-      "electric",
-      "hybrid",
-      "gas"
-     ],
-     "zone": "Toda la zona urbana de Popayán; no aplica en los recorridos de paso por las variantes norte y sur y la Circunvalar que fija el decreto (art. 7).",
-     "notes": [
-      "Incluye motos, motocarros, mototriciclos y cuatrimotos de servicio particular; prohíbe circular y parquear.",
-      "Exentos sin trámite: eléctricos, híbridos, a gas y gas/gasolina (art. 4, num. 15).",
-      "No aplica sábados, domingos ni festivos, salvo decreto del alcalde.",
-      "Hay permisos pagos de circulación por horario (art. 3); la app no los tiene en cuenta."
-     ],
-     "type": "weekday"
-    }
-   ]
-  },
-  {
    "id": "cdmx",
    "country": "MX",
    "name": "Ciudad de México",
@@ -2417,5 +2350,5 @@
    ]
   }
  ],
- "version": 2026121402
+ "version": 2026121403
 }
