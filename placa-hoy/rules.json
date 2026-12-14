@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "published": "2026-12-10",
+ "published": "2026-12-14",
  "countries": [
   {
    "id": "CO",
@@ -113,10 +113,10 @@
       "car"
      ],
      "valid_from": "2023-01-10",
-     "valid_to": "2026-12-20",
+     "valid_to": "2026-12-31",
      "decree": "Decreto 003 de 2023, compilado en el Decreto 652 de 2025",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
-     "last_verified": "2026-12-07",
+     "last_verified": "2026-12-14",
      "summary": "Lunes a viernes hábiles, 6:00–21:00. Días impares no circulan placas terminadas en 6, 7, 8, 9 y 0; días pares, 1, 2, 3, 4 y 5.",
      "type": "parity",
      "weekdays": [
@@ -165,10 +165,10 @@
       "moto"
      ],
      "valid_from": "2023-01-10",
-     "valid_to": "2026-12-20",
+     "valid_to": "2026-12-31",
      "decree": "Decreto 003 de 2023, compilado en el Decreto 652 de 2025",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
-     "last_verified": "2026-11-02",
+     "last_verified": "2026-12-14",
      "summary": "Las motos no tienen pico y placa en Bogotá.",
      "type": "none"
     }
@@ -1394,5 +1394,5 @@
    ]
   }
  ],
- "version": 2026121001
+ "version": 2026121401
 }
