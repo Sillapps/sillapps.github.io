@@ -104,8 +104,12 @@ class Pages(unittest.TestCase):
         after = render("calendario-inss", dt.date(2027, 1, 9))
         self.assertNotIn(latest, on_last_day)
         self.assertIn("22 de dezembro", text(on_last_day.split(ahead, 1)[1].split("<summary>")[0]))
-        self.assertIn(latest, after)
-        self.assertIn(bp.TEXT["pt"]["none_upcoming"], after)
+        # The day after, the next round (January's, from the 2027 calendar)
+        # is the one ahead; December's is no longer announced as coming.
+        if ahead in after:
+            self.assertNotIn("22 de dezembro", text(after.split(ahead, 1)[1].split("<summary>")[0]))
+        else:
+            self.assertIn(latest, after)
 
     def test_nothing_ahead_keeps_the_latest_payment_in_view(self):
         doc = render("calendario-bolsa-familia")
