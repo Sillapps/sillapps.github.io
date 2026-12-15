@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "published": "2026-12-14",
+ "published": "2026-12-15",
  "countries": [
   {
    "id": "CO",
@@ -2350,5 +2350,5 @@
    ]
   }
  ],
- "version": 2026121403
+ "version": 2026121501
 }
