@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026120801,
- "published": "2026-12-08",
+ "version": 2026121502,
+ "published": "2026-12-15",
  "countries": [
   {
    "code": "BR",
@@ -123,210 +123,18 @@
       "9",
       "0"
      ],
-     "official_url": "https://www.gov.br/inss/pt-br/assuntos/noticias/calendario-de-pagamentos-do-inss-de-2026-esta-disponivel",
+     "official_url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
      "calendars": [
       {
-       "id": "br_inss_ate_1sm_2026",
-       "source_url": "https://www.gov.br/inss/pt-br/assuntos/noticias/calendario-de-pagamentos-do-inss-de-2026-esta-disponivel",
-       "source_title": "Calendário de pagamentos do INSS de 2026 (INSS): benefícios até 1 salário mínimo",
-       "published": "2025-12-24",
-       "valid_from": "2025-12-22",
-       "valid_to": "2027-01-08",
-       "last_verified": "2026-11-06",
+       "id": "br_inss_ate_1sm_2027",
+       "source_url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
+       "source_title": "Calendário de pagamentos do INSS de 2027 (INSS): benefícios até 1 salário mínimo",
+       "published": "2026-12-08",
+       "valid_from": "2026-12-22",
+       "valid_to": "2028-01-07",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
-        {
-         "period": "2025-12",
-         "label": "Competência dezembro/2025 (pago dez/2025 e jan/2026)",
-         "by_key": {
-          "1": "2025-12-22",
-          "2": "2025-12-23",
-          "3": "2025-12-26",
-          "4": "2025-12-29",
-          "5": "2025-12-30",
-          "6": "2026-01-02",
-          "7": "2026-01-05",
-          "8": "2026-01-06",
-          "9": "2026-01-07",
-          "0": "2026-01-08"
-         }
-        },
-        {
-         "period": "2026-01",
-         "label": "Competência janeiro/2026 (pago jan/fev)",
-         "by_key": {
-          "1": "2026-01-26",
-          "2": "2026-01-27",
-          "3": "2026-01-28",
-          "4": "2026-01-29",
-          "5": "2026-01-30",
-          "6": "2026-02-02",
-          "7": "2026-02-03",
-          "8": "2026-02-04",
-          "9": "2026-02-05",
-          "0": "2026-02-06"
-         }
-        },
-        {
-         "period": "2026-02",
-         "label": "Competência fevereiro/2026 (pago fev/mar)",
-         "by_key": {
-          "1": "2026-02-23",
-          "2": "2026-02-24",
-          "3": "2026-02-25",
-          "4": "2026-02-26",
-          "5": "2026-02-27",
-          "6": "2026-03-02",
-          "7": "2026-03-03",
-          "8": "2026-03-04",
-          "9": "2026-03-05",
-          "0": "2026-03-06"
-         }
-        },
-        {
-         "period": "2026-03",
-         "label": "Competência março/2026 (pago mar/abr)",
-         "by_key": {
-          "1": "2026-03-25",
-          "2": "2026-03-26",
-          "3": "2026-03-27",
-          "4": "2026-03-30",
-          "5": "2026-03-31",
-          "6": "2026-04-01",
-          "7": "2026-04-02",
-          "8": "2026-04-06",
-          "9": "2026-04-07",
-          "0": "2026-04-08"
-         }
-        },
-        {
-         "period": "2026-04",
-         "label": "Competência abril/2026 (pago abr/mai)",
-         "by_key": {
-          "1": "2026-04-24",
-          "2": "2026-04-27",
-          "3": "2026-04-28",
-          "4": "2026-04-29",
-          "5": "2026-04-30",
-          "6": "2026-05-04",
-          "7": "2026-05-05",
-          "8": "2026-05-06",
-          "9": "2026-05-07",
-          "0": "2026-05-08"
-         }
-        },
-        {
-         "period": "2026-05",
-         "label": "Competência maio/2026 (pago mai/jun)",
-         "by_key": {
-          "1": "2026-05-25",
-          "2": "2026-05-26",
-          "3": "2026-05-27",
-          "4": "2026-05-28",
-          "5": "2026-05-29",
-          "6": "2026-06-01",
-          "7": "2026-06-02",
-          "8": "2026-06-03",
-          "9": "2026-06-05",
-          "0": "2026-06-08"
-         }
-        },
-        {
-         "period": "2026-06",
-         "label": "Competência junho/2026 (pago jun/jul)",
-         "by_key": {
-          "1": "2026-06-24",
-          "2": "2026-06-25",
-          "3": "2026-06-26",
-          "4": "2026-06-29",
-          "5": "2026-06-30",
-          "6": "2026-07-01",
-          "7": "2026-07-02",
-          "8": "2026-07-03",
-          "9": "2026-07-06",
-          "0": "2026-07-07"
-         }
-        },
-        {
-         "period": "2026-07",
-         "label": "Competência julho/2026 (pago jul/ago)",
-         "by_key": {
-          "1": "2026-07-27",
-          "2": "2026-07-28",
-          "3": "2026-07-29",
-          "4": "2026-07-30",
-          "5": "2026-07-31",
-          "6": "2026-08-03",
-          "7": "2026-08-04",
-          "8": "2026-08-05",
-          "9": "2026-08-06",
-          "0": "2026-08-07"
-         }
-        },
-        {
-         "period": "2026-08",
-         "label": "Competência agosto/2026 (pago ago/set)",
-         "by_key": {
-          "1": "2026-08-25",
-          "2": "2026-08-26",
-          "3": "2026-08-27",
-          "4": "2026-08-28",
-          "5": "2026-08-31",
-          "6": "2026-09-01",
-          "7": "2026-09-02",
-          "8": "2026-09-03",
-          "9": "2026-09-04",
-          "0": "2026-09-08"
-         }
-        },
-        {
-         "period": "2026-09",
-         "label": "Competência setembro/2026 (pago set/out)",
-         "by_key": {
-          "1": "2026-09-24",
-          "2": "2026-09-25",
-          "3": "2026-09-28",
-          "4": "2026-09-29",
-          "5": "2026-09-30",
-          "6": "2026-10-01",
-          "7": "2026-10-02",
-          "8": "2026-10-05",
-          "9": "2026-10-06",
-          "0": "2026-10-07"
-         }
-        },
-        {
-         "period": "2026-10",
-         "label": "Competência outubro/2026 (pago out/nov)",
-         "by_key": {
-          "1": "2026-10-26",
-          "2": "2026-10-27",
-          "3": "2026-10-28",
-          "4": "2026-10-29",
-          "5": "2026-10-30",
-          "6": "2026-11-03",
-          "7": "2026-11-04",
-          "8": "2026-11-05",
-          "9": "2026-11-06",
-          "0": "2026-11-09"
-         }
-        },
-        {
-         "period": "2026-11",
-         "label": "Competência novembro/2026 (pago nov/dez)",
-         "by_key": {
-          "1": "2026-11-24",
-          "2": "2026-11-25",
-          "3": "2026-11-26",
-          "4": "2026-11-27",
-          "5": "2026-11-30",
-          "6": "2026-12-01",
-          "7": "2026-12-02",
-          "8": "2026-12-03",
-          "9": "2026-12-04",
-          "0": "2026-12-07"
-         }
-        },
         {
          "period": "2026-12",
          "label": "Competência dezembro/2026 (pago dez/2026 e jan/2027)",
@@ -342,14 +150,205 @@
           "9": "2027-01-07",
           "0": "2027-01-08"
          }
+        },
+        {
+         "period": "2027-01",
+         "label": "Competência janeiro/2027 (pago jan/2027 e fev/2027)",
+         "by_key": {
+          "1": "2027-01-25",
+          "2": "2027-01-26",
+          "3": "2027-01-27",
+          "4": "2027-01-28",
+          "5": "2027-01-29",
+          "6": "2027-02-01",
+          "7": "2027-02-02",
+          "8": "2027-02-03",
+          "9": "2027-02-04",
+          "0": "2027-02-05"
+         }
+        },
+        {
+         "period": "2027-02",
+         "label": "Competência fevereiro/2027 (pago fev/2027 e mar/2027)",
+         "by_key": {
+          "1": "2027-02-22",
+          "2": "2027-02-23",
+          "3": "2027-02-24",
+          "4": "2027-02-25",
+          "5": "2027-02-26",
+          "6": "2027-03-01",
+          "7": "2027-03-02",
+          "8": "2027-03-03",
+          "9": "2027-03-04",
+          "0": "2027-03-05"
+         }
+        },
+        {
+         "period": "2027-03",
+         "label": "Competência março/2027 (pago mar/2027 e abr/2027)",
+         "by_key": {
+          "1": "2027-03-24",
+          "2": "2027-03-25",
+          "3": "2027-03-29",
+          "4": "2027-03-30",
+          "5": "2027-03-31",
+          "6": "2027-04-01",
+          "7": "2027-04-02",
+          "8": "2027-04-05",
+          "9": "2027-04-06",
+          "0": "2027-04-07"
+         }
+        },
+        {
+         "period": "2027-04",
+         "label": "Competência abril/2027 (pago abr/2027 e mai/2027)",
+         "by_key": {
+          "1": "2027-04-26",
+          "2": "2027-04-27",
+          "3": "2027-04-28",
+          "4": "2027-04-29",
+          "5": "2027-04-30",
+          "6": "2027-05-03",
+          "7": "2027-05-04",
+          "8": "2027-05-05",
+          "9": "2027-05-06",
+          "0": "2027-05-07"
+         }
+        },
+        {
+         "period": "2027-05",
+         "label": "Competência maio/2027 (pago mai/2027 e jun/2027)",
+         "by_key": {
+          "1": "2027-05-24",
+          "2": "2027-05-25",
+          "3": "2027-05-26",
+          "4": "2027-05-28",
+          "5": "2027-05-31",
+          "6": "2027-06-01",
+          "7": "2027-06-02",
+          "8": "2027-06-03",
+          "9": "2027-06-04",
+          "0": "2027-06-07"
+         }
+        },
+        {
+         "period": "2027-06",
+         "label": "Competência junho/2027 (pago jun/2027 e jul/2027)",
+         "by_key": {
+          "1": "2027-06-24",
+          "2": "2027-06-25",
+          "3": "2027-06-28",
+          "4": "2027-06-29",
+          "5": "2027-06-30",
+          "6": "2027-07-01",
+          "7": "2027-07-02",
+          "8": "2027-07-05",
+          "9": "2027-07-06",
+          "0": "2027-07-07"
+         }
+        },
+        {
+         "period": "2027-07",
+         "label": "Competência julho/2027 (pago jul/2027 e ago/2027)",
+         "by_key": {
+          "1": "2027-07-26",
+          "2": "2027-07-27",
+          "3": "2027-07-28",
+          "4": "2027-07-29",
+          "5": "2027-07-30",
+          "6": "2027-08-02",
+          "7": "2027-08-03",
+          "8": "2027-08-04",
+          "9": "2027-08-05",
+          "0": "2027-08-06"
+         }
+        },
+        {
+         "period": "2027-08",
+         "label": "Competência agosto/2027 (pago ago/2027 e set/2027)",
+         "by_key": {
+          "1": "2027-08-25",
+          "2": "2027-08-26",
+          "3": "2027-08-27",
+          "4": "2027-08-30",
+          "5": "2027-08-31",
+          "6": "2027-09-01",
+          "7": "2027-09-02",
+          "8": "2027-09-03",
+          "9": "2027-09-06",
+          "0": "2027-09-08"
+         }
+        },
+        {
+         "period": "2027-09",
+         "label": "Competência setembro/2027 (pago set/2027 e out/2027)",
+         "by_key": {
+          "1": "2027-09-24",
+          "2": "2027-09-27",
+          "3": "2027-09-28",
+          "4": "2027-09-29",
+          "5": "2027-09-30",
+          "6": "2027-10-01",
+          "7": "2027-10-04",
+          "8": "2027-10-05",
+          "9": "2027-10-06",
+          "0": "2027-10-07"
+         }
+        },
+        {
+         "period": "2027-10",
+         "label": "Competência outubro/2027 (pago out/2027 e nov/2027)",
+         "by_key": {
+          "1": "2027-10-25",
+          "2": "2027-10-26",
+          "3": "2027-10-27",
+          "4": "2027-10-28",
+          "5": "2027-10-29",
+          "6": "2027-11-01",
+          "7": "2027-11-03",
+          "8": "2027-11-04",
+          "9": "2027-11-05",
+          "0": "2027-11-08"
+         }
+        },
+        {
+         "period": "2027-11",
+         "label": "Competência novembro/2027 (pago nov/2027 e dez/2027)",
+         "by_key": {
+          "1": "2027-11-24",
+          "2": "2027-11-25",
+          "3": "2027-11-26",
+          "4": "2027-11-29",
+          "5": "2027-11-30",
+          "6": "2027-12-01",
+          "7": "2027-12-02",
+          "8": "2027-12-03",
+          "9": "2027-12-06",
+          "0": "2027-12-07"
+         }
+        },
+        {
+         "period": "2027-12",
+         "label": "Competência dezembro/2027 (pago dez/2027 e jan/2028)",
+         "by_key": {
+          "1": "2027-12-23",
+          "2": "2027-12-27",
+          "3": "2027-12-28",
+          "4": "2027-12-29",
+          "5": "2027-12-30",
+          "6": "2028-01-03",
+          "7": "2028-01-04",
+          "8": "2028-01-05",
+          "9": "2028-01-06",
+          "0": "2028-01-07"
+         }
         }
        ],
        "notes": [
-        "Use o último número do benefício antes do traço, sem contar o dígito verificador. Ex.: em 0104-7, o final é 4.",
+        "Use o último número do benefício antes do traço, sem contar o dígito verificador. Ex.: em 010.123.456-8, o final é 6.",
         "Vale para aposentadorias, pensões e auxílios de até 1 salário mínimo, incluindo o BPC/LOAS.",
         "Competência é o mês de referência do benefício; o pagamento cai entre o fim desse mês e o início do mês seguinte.",
-        "Confira valor e data no app ou site Meu INSS (extrato de pagamento) ou pelo telefone 135.",
-        "Em 2026 o 13º foi antecipado: 1ª parcela paga junto com a competência abril e 2ª parcela com a competência maio."
+        "Confira valor e data no app ou site Meu INSS (extrato de pagamento) ou pelo telefone 135."
        ]
       }
      ],
@@ -377,210 +376,18 @@
       "9",
       "0"
      ],
-     "official_url": "https://www.gov.br/inss/pt-br/assuntos/noticias/calendario-de-pagamentos-do-inss-de-2026-esta-disponivel",
+     "official_url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
      "calendars": [
       {
-       "id": "br_inss_acima_1sm_2026",
-       "source_url": "https://www.gov.br/inss/pt-br/assuntos/noticias/calendario-de-pagamentos-do-inss-de-2026-esta-disponivel",
-       "source_title": "Calendário de pagamentos do INSS de 2026 (INSS): benefícios acima de 1 salário mínimo",
-       "published": "2025-12-24",
-       "valid_from": "2026-01-02",
-       "valid_to": "2027-01-08",
-       "last_verified": "2026-11-06",
+       "id": "br_inss_acima_1sm_2027",
+       "source_url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
+       "source_title": "Calendário de pagamentos do INSS de 2027 (INSS): benefícios acima de 1 salário mínimo",
+       "published": "2026-12-08",
+       "valid_from": "2027-01-04",
+       "valid_to": "2028-01-07",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
-        {
-         "period": "2025-12",
-         "label": "Competência dezembro/2025 (pago jan/2026)",
-         "by_key": {
-          "1": "2026-01-02",
-          "2": "2026-01-05",
-          "3": "2026-01-06",
-          "4": "2026-01-07",
-          "5": "2026-01-08",
-          "6": "2026-01-02",
-          "7": "2026-01-05",
-          "8": "2026-01-06",
-          "9": "2026-01-07",
-          "0": "2026-01-08"
-         }
-        },
-        {
-         "period": "2026-01",
-         "label": "Competência janeiro/2026 (pago fev)",
-         "by_key": {
-          "1": "2026-02-02",
-          "2": "2026-02-03",
-          "3": "2026-02-04",
-          "4": "2026-02-05",
-          "5": "2026-02-06",
-          "6": "2026-02-02",
-          "7": "2026-02-03",
-          "8": "2026-02-04",
-          "9": "2026-02-05",
-          "0": "2026-02-06"
-         }
-        },
-        {
-         "period": "2026-02",
-         "label": "Competência fevereiro/2026 (pago mar)",
-         "by_key": {
-          "1": "2026-03-02",
-          "2": "2026-03-03",
-          "3": "2026-03-04",
-          "4": "2026-03-05",
-          "5": "2026-03-06",
-          "6": "2026-03-02",
-          "7": "2026-03-03",
-          "8": "2026-03-04",
-          "9": "2026-03-05",
-          "0": "2026-03-06"
-         }
-        },
-        {
-         "period": "2026-03",
-         "label": "Competência março/2026 (pago abr)",
-         "by_key": {
-          "1": "2026-04-01",
-          "2": "2026-04-02",
-          "3": "2026-04-06",
-          "4": "2026-04-07",
-          "5": "2026-04-08",
-          "6": "2026-04-01",
-          "7": "2026-04-02",
-          "8": "2026-04-06",
-          "9": "2026-04-07",
-          "0": "2026-04-08"
-         }
-        },
-        {
-         "period": "2026-04",
-         "label": "Competência abril/2026 (pago mai)",
-         "by_key": {
-          "1": "2026-05-04",
-          "2": "2026-05-05",
-          "3": "2026-05-06",
-          "4": "2026-05-07",
-          "5": "2026-05-08",
-          "6": "2026-05-04",
-          "7": "2026-05-05",
-          "8": "2026-05-06",
-          "9": "2026-05-07",
-          "0": "2026-05-08"
-         }
-        },
-        {
-         "period": "2026-05",
-         "label": "Competência maio/2026 (pago jun)",
-         "by_key": {
-          "1": "2026-06-01",
-          "2": "2026-06-02",
-          "3": "2026-06-03",
-          "4": "2026-06-05",
-          "5": "2026-06-08",
-          "6": "2026-06-01",
-          "7": "2026-06-02",
-          "8": "2026-06-03",
-          "9": "2026-06-05",
-          "0": "2026-06-08"
-         }
-        },
-        {
-         "period": "2026-06",
-         "label": "Competência junho/2026 (pago jul)",
-         "by_key": {
-          "1": "2026-07-01",
-          "2": "2026-07-02",
-          "3": "2026-07-03",
-          "4": "2026-07-06",
-          "5": "2026-07-07",
-          "6": "2026-07-01",
-          "7": "2026-07-02",
-          "8": "2026-07-03",
-          "9": "2026-07-06",
-          "0": "2026-07-07"
-         }
-        },
-        {
-         "period": "2026-07",
-         "label": "Competência julho/2026 (pago ago)",
-         "by_key": {
-          "1": "2026-08-03",
-          "2": "2026-08-04",
-          "3": "2026-08-05",
-          "4": "2026-08-06",
-          "5": "2026-08-07",
-          "6": "2026-08-03",
-          "7": "2026-08-04",
-          "8": "2026-08-05",
-          "9": "2026-08-06",
-          "0": "2026-08-07"
-         }
-        },
-        {
-         "period": "2026-08",
-         "label": "Competência agosto/2026 (pago set)",
-         "by_key": {
-          "1": "2026-09-01",
-          "2": "2026-09-02",
-          "3": "2026-09-03",
-          "4": "2026-09-04",
-          "5": "2026-09-08",
-          "6": "2026-09-01",
-          "7": "2026-09-02",
-          "8": "2026-09-03",
-          "9": "2026-09-04",
-          "0": "2026-09-08"
-         }
-        },
-        {
-         "period": "2026-09",
-         "label": "Competência setembro/2026 (pago out)",
-         "by_key": {
-          "1": "2026-10-01",
-          "2": "2026-10-02",
-          "3": "2026-10-05",
-          "4": "2026-10-06",
-          "5": "2026-10-07",
-          "6": "2026-10-01",
-          "7": "2026-10-02",
-          "8": "2026-10-05",
-          "9": "2026-10-06",
-          "0": "2026-10-07"
-         }
-        },
-        {
-         "period": "2026-10",
-         "label": "Competência outubro/2026 (pago nov)",
-         "by_key": {
-          "1": "2026-11-03",
-          "2": "2026-11-04",
-          "3": "2026-11-05",
-          "4": "2026-11-06",
-          "5": "2026-11-09",
-          "6": "2026-11-03",
-          "7": "2026-11-04",
-          "8": "2026-11-05",
-          "9": "2026-11-06",
-          "0": "2026-11-09"
-         }
-        },
-        {
-         "period": "2026-11",
-         "label": "Competência novembro/2026 (pago dez)",
-         "by_key": {
-          "1": "2026-12-01",
-          "2": "2026-12-02",
-          "3": "2026-12-03",
-          "4": "2026-12-04",
-          "5": "2026-12-07",
-          "6": "2026-12-01",
-          "7": "2026-12-02",
-          "8": "2026-12-03",
-          "9": "2026-12-04",
-          "0": "2026-12-07"
-         }
-        },
         {
          "period": "2026-12",
          "label": "Competência dezembro/2026 (pago jan/2027)",
@@ -596,14 +403,205 @@
           "9": "2027-01-07",
           "0": "2027-01-08"
          }
+        },
+        {
+         "period": "2027-01",
+         "label": "Competência janeiro/2027 (pago fev/2027)",
+         "by_key": {
+          "1": "2027-02-01",
+          "2": "2027-02-02",
+          "3": "2027-02-03",
+          "4": "2027-02-04",
+          "5": "2027-02-05",
+          "6": "2027-02-01",
+          "7": "2027-02-02",
+          "8": "2027-02-03",
+          "9": "2027-02-04",
+          "0": "2027-02-05"
+         }
+        },
+        {
+         "period": "2027-02",
+         "label": "Competência fevereiro/2027 (pago mar/2027)",
+         "by_key": {
+          "1": "2027-03-01",
+          "2": "2027-03-02",
+          "3": "2027-03-03",
+          "4": "2027-03-04",
+          "5": "2027-03-05",
+          "6": "2027-03-01",
+          "7": "2027-03-02",
+          "8": "2027-03-03",
+          "9": "2027-03-04",
+          "0": "2027-03-05"
+         }
+        },
+        {
+         "period": "2027-03",
+         "label": "Competência março/2027 (pago abr/2027)",
+         "by_key": {
+          "1": "2027-04-01",
+          "2": "2027-04-02",
+          "3": "2027-04-05",
+          "4": "2027-04-06",
+          "5": "2027-04-07",
+          "6": "2027-04-01",
+          "7": "2027-04-02",
+          "8": "2027-04-05",
+          "9": "2027-04-06",
+          "0": "2027-04-07"
+         }
+        },
+        {
+         "period": "2027-04",
+         "label": "Competência abril/2027 (pago mai/2027)",
+         "by_key": {
+          "1": "2027-05-03",
+          "2": "2027-05-04",
+          "3": "2027-05-05",
+          "4": "2027-05-06",
+          "5": "2027-05-07",
+          "6": "2027-05-03",
+          "7": "2027-05-04",
+          "8": "2027-05-05",
+          "9": "2027-05-06",
+          "0": "2027-05-07"
+         }
+        },
+        {
+         "period": "2027-05",
+         "label": "Competência maio/2027 (pago jun/2027)",
+         "by_key": {
+          "1": "2027-06-01",
+          "2": "2027-06-02",
+          "3": "2027-06-03",
+          "4": "2027-06-04",
+          "5": "2027-06-07",
+          "6": "2027-06-01",
+          "7": "2027-06-02",
+          "8": "2027-06-03",
+          "9": "2027-06-04",
+          "0": "2027-06-07"
+         }
+        },
+        {
+         "period": "2027-06",
+         "label": "Competência junho/2027 (pago jul/2027)",
+         "by_key": {
+          "1": "2027-07-01",
+          "2": "2027-07-02",
+          "3": "2027-07-05",
+          "4": "2027-07-06",
+          "5": "2027-07-07",
+          "6": "2027-07-01",
+          "7": "2027-07-02",
+          "8": "2027-07-05",
+          "9": "2027-07-06",
+          "0": "2027-07-07"
+         }
+        },
+        {
+         "period": "2027-07",
+         "label": "Competência julho/2027 (pago ago/2027)",
+         "by_key": {
+          "1": "2027-08-02",
+          "2": "2027-08-03",
+          "3": "2027-08-04",
+          "4": "2027-08-05",
+          "5": "2027-08-06",
+          "6": "2027-08-02",
+          "7": "2027-08-03",
+          "8": "2027-08-04",
+          "9": "2027-08-05",
+          "0": "2027-08-06"
+         }
+        },
+        {
+         "period": "2027-08",
+         "label": "Competência agosto/2027 (pago set/2027)",
+         "by_key": {
+          "1": "2027-09-01",
+          "2": "2027-09-02",
+          "3": "2027-09-03",
+          "4": "2027-09-06",
+          "5": "2027-09-08",
+          "6": "2027-09-01",
+          "7": "2027-09-02",
+          "8": "2027-09-03",
+          "9": "2027-09-06",
+          "0": "2027-09-08"
+         }
+        },
+        {
+         "period": "2027-09",
+         "label": "Competência setembro/2027 (pago out/2027)",
+         "by_key": {
+          "1": "2027-10-01",
+          "2": "2027-10-04",
+          "3": "2027-10-05",
+          "4": "2027-10-06",
+          "5": "2027-10-07",
+          "6": "2027-10-01",
+          "7": "2027-10-04",
+          "8": "2027-10-05",
+          "9": "2027-10-06",
+          "0": "2027-10-07"
+         }
+        },
+        {
+         "period": "2027-10",
+         "label": "Competência outubro/2027 (pago nov/2027)",
+         "by_key": {
+          "1": "2027-11-01",
+          "2": "2027-11-03",
+          "3": "2027-11-04",
+          "4": "2027-11-05",
+          "5": "2027-11-08",
+          "6": "2027-11-01",
+          "7": "2027-11-03",
+          "8": "2027-11-04",
+          "9": "2027-11-05",
+          "0": "2027-11-08"
+         }
+        },
+        {
+         "period": "2027-11",
+         "label": "Competência novembro/2027 (pago dez/2027)",
+         "by_key": {
+          "1": "2027-12-01",
+          "2": "2027-12-02",
+          "3": "2027-12-03",
+          "4": "2027-12-06",
+          "5": "2027-12-07",
+          "6": "2027-12-01",
+          "7": "2027-12-02",
+          "8": "2027-12-03",
+          "9": "2027-12-06",
+          "0": "2027-12-07"
+         }
+        },
+        {
+         "period": "2027-12",
+         "label": "Competência dezembro/2027 (pago jan/2028)",
+         "by_key": {
+          "1": "2028-01-03",
+          "2": "2028-01-04",
+          "3": "2028-01-05",
+          "4": "2028-01-06",
+          "5": "2028-01-07",
+          "6": "2028-01-03",
+          "7": "2028-01-04",
+          "8": "2028-01-05",
+          "9": "2028-01-06",
+          "0": "2028-01-07"
+         }
         }
        ],
        "notes": [
-        "Use o último número do benefício antes do traço, sem contar o dígito verificador. Ex.: em 0104-7, o final é 4.",
+        "Use o último número do benefício antes do traço, sem contar o dígito verificador. Ex.: em 010.123.456-8, o final é 6.",
         "Finais pagos no mesmo dia: 1 e 6, 2 e 7, 3 e 8, 4 e 9, 5 e 0.",
         "Competência é o mês de referência do benefício; o pagamento cai entre o fim desse mês e o início do mês seguinte.",
-        "Confira valor e data no app ou site Meu INSS (extrato de pagamento) ou pelo telefone 135.",
-        "Em 2026 o 13º foi antecipado: 1ª parcela paga junto com a competência abril e 2ª parcela com a competência maio."
+        "Confira valor e data no app ou site Meu INSS (extrato de pagamento) ou pelo telefone 135."
        ]
       }
      ],
@@ -642,7 +640,7 @@
        "published": "2025-12-31",
        "valid_from": "2026-02-16",
        "valid_to": "2026-12-30",
-       "last_verified": "2026-11-06",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -730,7 +728,7 @@
        "published": "2026-02-19",
        "valid_from": "2026-03-23",
        "valid_to": "2027-03-01",
-       "last_verified": "2026-11-06",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -852,7 +850,7 @@
        "published": "2026-02-19",
        "valid_from": "2026-03-23",
        "valid_to": "2027-03-01",
-       "last_verified": "2026-11-06",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -1071,7 +1069,7 @@
        "published": "2026-10-27",
        "valid_from": "2026-11-01",
        "valid_to": "2026-12-31",
-       "last_verified": "2026-10-29",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -1179,7 +1177,7 @@
        "published": "2026-10-27",
        "valid_from": "2026-11-01",
        "valid_to": "2026-12-31",
-       "last_verified": "2026-10-29",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -1287,7 +1285,7 @@
        "published": "2026-10-27",
        "valid_from": "2026-11-01",
        "valid_to": "2026-12-31",
-       "last_verified": "2026-10-29",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -1395,7 +1393,7 @@
        "published": "2026-10-27",
        "valid_from": "2026-11-01",
        "valid_to": "2026-12-31",
-       "last_verified": "2026-10-29",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
@@ -1497,46 +1495,46 @@
      "official_url": "https://www.programasparaelbienestar.gob.mx/programas/infancias/beca-rita-cetina/",
      "calendars": [
       {
-       "id": "mx_beca_rita_cetina_2026_sep_oct",
-       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/beca-rita-cetina-inicia-depositos-para-secundaria-este-es-es-calendario-de-pagos/",
-       "source_title": "Beca Rita Cetina inicia depósitos para secundaria; este es el calendario de pagos",
-       "published": "2026-10-05",
-       "valid_from": "2026-09-01",
-       "valid_to": "2026-10-31",
-       "last_verified": "2026-10-14",
+       "id": "mx_beca_rita_cetina_2026_nov_dic",
+       "source_url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/la-beca-rita-cetina-para-secundaria-cierra-el-ano-con-depositos-del-15-al-23-de-diciembre/",
+       "source_title": "La Beca Rita Cetina cierra el año con depósitos del 15 al 23 de diciembre",
+       "published": "2026-12-14",
+       "valid_from": "2026-11-01",
+       "valid_to": "2026-12-31",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
-         "period": "2026-10",
-         "label": "Bimestre septiembre-octubre (pago en octubre)",
+         "period": "2026-12",
+         "label": "Bimestre noviembre-diciembre (pago en diciembre)",
          "by_key": {
-          "A": "2026-10-05",
-          "B": "2026-10-05",
-          "C": "2026-10-06",
-          "D": "2026-10-07",
-          "E": "2026-10-07",
-          "F": "2026-10-07",
-          "G": "2026-10-08",
-          "H": "2026-10-09",
-          "I": "2026-10-09",
-          "J": "2026-10-09",
-          "K": "2026-10-09",
-          "L": "2026-10-09",
-          "M": "2026-10-12",
-          "N": "2026-10-13",
-          "Ñ": "2026-10-13",
-          "O": "2026-10-13",
-          "P": "2026-10-13",
-          "Q": "2026-10-13",
-          "R": "2026-10-14",
-          "S": "2026-10-15",
-          "T": "2026-10-16",
-          "U": "2026-10-16",
-          "V": "2026-10-16",
-          "W": "2026-10-16",
-          "X": "2026-10-16",
-          "Y": "2026-10-16",
-          "Z": "2026-10-16"
+          "A": "2026-12-15",
+          "B": "2026-12-15",
+          "C": "2026-12-16",
+          "D": "2026-12-16",
+          "E": "2026-12-16",
+          "F": "2026-12-17",
+          "G": "2026-12-17",
+          "H": "2026-12-18",
+          "I": "2026-12-18",
+          "J": "2026-12-18",
+          "K": "2026-12-18",
+          "L": "2026-12-18",
+          "M": "2026-12-21",
+          "N": "2026-12-21",
+          "Ñ": "2026-12-21",
+          "O": "2026-12-21",
+          "P": "2026-12-22",
+          "Q": "2026-12-22",
+          "R": "2026-12-22",
+          "S": "2026-12-23",
+          "T": "2026-12-23",
+          "U": "2026-12-23",
+          "V": "2026-12-23",
+          "W": "2026-12-23",
+          "X": "2026-12-23",
+          "Y": "2026-12-23",
+          "Z": "2026-12-23"
          }
         }
        ],
@@ -1544,8 +1542,8 @@
         "El depósito llega a la tarjeta del Banco del Bienestar; los pagos son escalonados y se depositan a partir de la fecha del calendario, ten paciencia.",
         "La letra es la inicial del primer apellido de la o el titular de la tarjeta.",
         "En la Beca Rita Cetina la letra es la del primer apellido de la madre, padre, tutora o tutor registrado como titular.",
-        "Calendario para familias de continuidad.",
-        "Calendario de secundaria, primer bimestre del ciclo escolar 2026-2027. En primaria el apoyo es anual (útiles y uniformes) y se pagó en agosto."
+        "Segundo bimestre del ciclo escolar 2026-2027. Calendario para las familias que ya han recibido pagos bimestrales de la beca.",
+        "En primaria el apoyo es anual (útiles y uniformes) y se pagó en agosto."
        ]
       }
      ],
@@ -1554,14 +1552,7 @@
      ],
      "next_label": "",
      "day_note": "",
-     "pending": [
-      {
-       "period": "2026-11",
-       "label": "Bimestre noviembre-diciembre",
-       "expected": "En 2025 el calendario del bimestre noviembre-diciembre se publicó el 1 de diciembre.",
-       "months": 2
-      }
-     ]
+     "pending": []
     },
     {
      "id": "mx_beca_benito_juarez",
@@ -1876,7 +1867,7 @@
        "published": "2026-03-23",
        "valid_from": "2026-04-01",
        "valid_to": "2027-03-31",
-       "last_verified": "2026-11-06",
+       "last_verified": "2026-12-15",
        "status": "official",
        "payments": [
         {
