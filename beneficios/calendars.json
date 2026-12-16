@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026121502,
- "published": "2026-12-15",
+ "version": 2026121601,
+ "published": "2026-12-16",
  "countries": [
   {
    "code": "BR",
@@ -2027,17 +2027,37 @@
      "key": "none",
      "key_values": [],
      "official_url": "https://www.sanews.gov.za/south-africa/public-comment-sought-special-covid-19-srd-amendments",
-     "calendars": [],
+     "calendars": [
+      {
+       "id": "za_srd_2026_12",
+       "source_url": "https://www.facebook.com/photo/?fbid=1587954376694318",
+       "source_title": "SASSA official post 'COVID-19 SRD payment dates' for December 2026 (SASSA News on Facebook, 14 December 2026)",
+       "published": "2026-12-14",
+       "valid_from": "2026-12-01",
+       "valid_to": "2026-12-31",
+       "last_verified": "2026-12-16",
+       "status": "official",
+       "payments": [
+        {
+         "period": "2026-12",
+         "label": "December 2026",
+         "all": {
+          "from": "2026-12-22",
+          "to": "2026-12-23"
+         }
+        }
+       ],
+       "notes": [
+        "SASSA pays the December 2026 SRD grant on 22 and 23 December 2026.",
+        "The SRD grant is R370 per month and is extended until 31 March 2027.",
+        "Only approved applicants are paid for a month. Check your own pay date and status on srd.sassa.gov.za."
+       ]
+      }
+     ],
      "notes": [],
      "next_label": "",
      "day_note": "",
      "pending": [
-      {
-       "period": "2026-12",
-       "label": "December 2026",
-       "expected": "SASSA announces the SRD payment dates each month, a few days before. In 2026 SRD was paid in the second half of the month (from about the 20th). Check your status on srd.sassa.gov.za.",
-       "months": 1
-      },
       {
        "period": "2027-01",
        "label": "January 2027",
