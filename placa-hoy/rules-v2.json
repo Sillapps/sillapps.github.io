@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published": "2026-12-18",
+ "published": "2026-12-21",
  "countries": [
   {
    "id": "CO",
@@ -116,7 +116,7 @@
      "valid_to": "2026-12-31",
      "decree": "Decreto 003 de 2023, compilado en el Decreto 652 de 2025",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
-     "last_verified": "2026-12-14",
+     "last_verified": "2026-12-21",
      "summary": "Lunes a viernes hábiles, 6:00–21:00. Días impares no circulan placas terminadas en 6, 7, 8, 9 y 0; días pares, 1, 2, 3, 4 y 5.",
      "type": "parity",
      "weekdays": [
@@ -304,7 +304,7 @@
      "valid_to": "2027-01-29",
      "decree": "Decreto 1490 de 2026 (30 de julio)",
      "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/",
-     "last_verified": "2026-09-26",
+     "last_verified": "2026-12-21",
      "summary": "Lunes a viernes hábiles, 5:00–20:00, por el último dígito: lunes 5 y 8, martes 1 y 4, miércoles 0 y 2, jueves 3 y 6, viernes 7 y 9.",
      "days": {
       "1": [
@@ -355,7 +355,7 @@
      "valid_to": "2027-01-29",
      "decree": "Decreto 1490 de 2026 (30 de julio)",
      "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/",
-     "last_verified": "2026-09-26",
+     "last_verified": "2026-12-21",
      "summary": "Motos por el PRIMER dígito de la placa, mismos días y horario: lunes 5 y 8, martes 1 y 4, miércoles 0 y 2, jueves 3 y 6, viernes 7 y 9.",
      "digit": "first",
      "days": {
@@ -394,6 +394,74 @@
       "Solo las motos eléctricas están exentas (las híbridas y a gas no)."
      ],
      "type": "weekday"
+    }
+   ],
+   "overrides": [
+    {
+     "date": "2026-12-23",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2026-12-24",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2026-12-28",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2026-12-29",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2026-12-30",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2026-12-31",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2027-01-04",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2027-01-05",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2027-01-06",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2027-01-07",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
+    },
+    {
+     "date": "2027-01-08",
+     "action": "unconfirmed",
+     "note": "El alcalde de Medellín anunció que no habrá pico y placa del 23 de diciembre al 11 de enero (vuelve el martes 12 de enero). Falta el decreto, y los otros municipios del Valle de Aburrá deciden aparte.",
+     "source_url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-nueva-rotacion-del-pico-y-placa-en-medellin-comenzara-a-regir-a-partir-del-lunes-3-de-agosto/"
     }
    ]
   },
@@ -3329,5 +3397,5 @@
    ]
   }
  ],
- "version": 2026121801
+ "version": 2026122101
 }
