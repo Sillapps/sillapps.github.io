@@ -2006,10 +2006,10 @@
      ],
      "valid_from": "2026-12-21",
      "valid_to": "2026-12-27",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
-     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
-     "summary": "Semana del 21/12 (ciclo 3), lunes a sábado (no festivos), 7:30–19:00: lunes 4 y 5, martes 6 y 7, miércoles 8 y 9, jueves 0 y 1, viernes 2 y 3, sábado 4 y 5.",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
+     "last_verified": "2026-12-23",
+     "summary": "Semana del 21/12 (ciclo 3), lunes a viernes (no festivos), 7:30–19:00: lunes 4 y 5, martes 6 y 7, miércoles 8 y 9, jueves 0 y 1, viernes 2 y 3.",
      "days": {
       "1": [
        4,
@@ -2030,10 +2030,6 @@
       "5": [
        2,
        3
-      ],
-      "6": [
-       4,
-       5
       ]
      },
      "hours": [
@@ -2049,7 +2045,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2066,10 +2062,10 @@
      ],
      "valid_from": "2026-12-28",
      "valid_to": "2027-01-03",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
-     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
-     "summary": "Semana del 28/12 (ciclo 4), lunes a sábado (no festivos), 7:30–19:00: lunes 6 y 7, martes 8 y 9, miércoles 0 y 1, jueves 2 y 3, viernes 4 y 5, sábado 6 y 7.",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
+     "last_verified": "2026-12-23",
+     "summary": "Semana del 28/12 (ciclo 4), lunes a viernes (no festivos), 7:30–19:00: lunes 6 y 7, martes 8 y 9, miércoles 0 y 1, jueves 2 y 3, viernes 4 y 5.",
      "days": {
       "1": [
        6,
@@ -2090,10 +2086,6 @@
       "5": [
        4,
        5
-      ],
-      "6": [
-       6,
-       7
       ]
      },
      "hours": [
@@ -2109,7 +2101,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2126,10 +2118,10 @@
      ],
      "valid_from": "2027-01-04",
      "valid_to": "2027-01-10",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
-     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
-     "summary": "Semana del 4/1 (ciclo 5), lunes a sábado (no festivos), 7:30–19:00: lunes 8 y 9, martes 0 y 1, miércoles 2 y 3, jueves 4 y 5, viernes 6 y 7, sábado 8 y 9.",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
+     "last_verified": "2026-12-23",
+     "summary": "Semana del 4/1 (ciclo 5), lunes a viernes (no festivos), 7:30–19:00: lunes 8 y 9, martes 0 y 1, miércoles 2 y 3, jueves 4 y 5, viernes 6 y 7.",
      "days": {
       "1": [
        8,
@@ -2150,10 +2142,6 @@
       "5": [
        6,
        7
-      ],
-      "6": [
-       8,
-       9
       ]
      },
      "hours": [
@@ -2169,7 +2157,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2186,9 +2174,9 @@
      ],
      "valid_from": "2027-01-11",
      "valid_to": "2027-01-17",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 11/1 (ciclo 1), lunes a sábado (no festivos), 7:30–19:00: lunes 0 y 1, martes 2 y 3, miércoles 4 y 5, jueves 6 y 7, viernes 8 y 9, sábado 0 y 1.",
      "days": {
       "1": [
@@ -2229,7 +2217,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2246,9 +2234,9 @@
      ],
      "valid_from": "2027-01-18",
      "valid_to": "2027-01-24",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 18/1 (ciclo 2), lunes a sábado (no festivos), 7:30–19:00: lunes 2 y 3, martes 4 y 5, miércoles 6 y 7, jueves 8 y 9, viernes 0 y 1, sábado 2 y 3.",
      "days": {
       "1": [
@@ -2289,7 +2277,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2306,9 +2294,9 @@
      ],
      "valid_from": "2027-01-25",
      "valid_to": "2027-01-31",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 25/1 (ciclo 3), lunes a sábado (no festivos), 7:30–19:00: lunes 4 y 5, martes 6 y 7, miércoles 8 y 9, jueves 0 y 1, viernes 2 y 3, sábado 4 y 5.",
      "days": {
       "1": [
@@ -2349,7 +2337,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2366,9 +2354,9 @@
      ],
      "valid_from": "2027-02-01",
      "valid_to": "2027-02-07",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 1/2 (ciclo 4), lunes a sábado (no festivos), 7:30–19:00: lunes 6 y 7, martes 8 y 9, miércoles 0 y 1, jueves 2 y 3, viernes 4 y 5, sábado 6 y 7.",
      "days": {
       "1": [
@@ -2409,7 +2397,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2426,9 +2414,9 @@
      ],
      "valid_from": "2027-02-08",
      "valid_to": "2027-02-14",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 8/2 (ciclo 5), lunes a sábado (no festivos), 7:30–19:00: lunes 8 y 9, martes 0 y 1, miércoles 2 y 3, jueves 4 y 5, viernes 6 y 7, sábado 8 y 9.",
      "days": {
       "1": [
@@ -2469,7 +2457,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2486,9 +2474,9 @@
      ],
      "valid_from": "2027-02-15",
      "valid_to": "2027-02-21",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 15/2 (ciclo 1), lunes a sábado (no festivos), 7:30–19:00: lunes 0 y 1, martes 2 y 3, miércoles 4 y 5, jueves 6 y 7, viernes 8 y 9, sábado 0 y 1.",
      "days": {
       "1": [
@@ -2529,7 +2517,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2546,9 +2534,9 @@
      ],
      "valid_from": "2027-02-22",
      "valid_to": "2027-02-28",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 22/2 (ciclo 2), lunes a sábado (no festivos), 7:30–19:00: lunes 2 y 3, martes 4 y 5, miércoles 6 y 7, jueves 8 y 9, viernes 0 y 1, sábado 2 y 3.",
      "days": {
       "1": [
@@ -2589,7 +2577,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2606,9 +2594,9 @@
      ],
      "valid_from": "2027-03-01",
      "valid_to": "2027-03-07",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 1/3 (ciclo 3), lunes a sábado (no festivos), 7:30–19:00: lunes 4 y 5, martes 6 y 7, miércoles 8 y 9, jueves 0 y 1, viernes 2 y 3, sábado 4 y 5.",
      "days": {
       "1": [
@@ -2649,7 +2637,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2666,9 +2654,9 @@
      ],
      "valid_from": "2027-03-08",
      "valid_to": "2027-03-14",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 8/3 (ciclo 4), lunes a sábado (no festivos), 7:30–19:00: lunes 6 y 7, martes 8 y 9, miércoles 0 y 1, jueves 2 y 3, viernes 4 y 5, sábado 6 y 7.",
      "days": {
       "1": [
@@ -2709,7 +2697,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2726,9 +2714,9 @@
      ],
      "valid_from": "2027-03-15",
      "valid_to": "2027-03-20",
-     "decree": "Decreto 0175 de 2026, modificado por el Decreto 0243 de 2026 (14 de diciembre)",
+     "decree": "Decreto 0175 de 2026, modificado por los Decretos 0243 y 0247 de 2026 (14 y 21 de diciembre)",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116978:dec-0243-14-dic-2026",
-     "last_verified": "2026-12-18",
+     "last_verified": "2026-12-23",
      "summary": "Semana del 15/3 (ciclo 5), lunes a sábado (no festivos), 7:30–19:00: lunes 8 y 9, martes 0 y 1, miércoles 2 y 3, jueves 4 y 5, viernes 6 y 7, sábado 8 y 9.",
      "days": {
       "1": [
@@ -2769,7 +2757,7 @@
      ],
      "zone": "En la ciudad de San Juan de Pasto.",
      "notes": [
-      "Desde el 21 de diciembre de 2026 también los sábados (Decreto 0243 de 2026).",
+      "Los sábados, solo desde el 16 de enero de 2027 (Decreto 0247 de 2026).",
       "Ciclo semanal: cada semana cambian los dígitos de cada día (5 ciclos que se repiten).",
       "Carros y motos por el último dígito numérico de la placa, en la ciudad de San Juan de Pasto.",
       "Exentos: eléctricos, híbridos y a gas natural o propano (Decreto 0243 de 2026, art. 3, num. 16).",
@@ -2784,24 +2772,96 @@
      "date": "2027-01-04",
      "action": "unconfirmed",
      "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
-     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
+     "kinds": [
+      "car"
+     ]
     },
     {
      "date": "2027-01-05",
      "action": "unconfirmed",
      "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
-     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
+     "kinds": [
+      "car"
+     ]
     },
     {
      "date": "2027-01-06",
      "action": "unconfirmed",
      "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
-     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
+     "kinds": [
+      "car"
+     ]
     },
     {
      "date": "2027-01-07",
      "action": "unconfirmed",
      "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2026-12-24",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna desde las 19:00 hasta las 4:00 del sábado 26 (Decreto 0249 de 2026, con excepciones por oficio). Antes, pico y placa: placas 0 y 1, de 7:30 a 19:00.",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2026-12-25",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna en todo el día, hasta las 4:00 del sábado 26 (Decreto 0249 de 2026, con excepciones por oficio).",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2026-12-31",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna desde las 19:00 hasta las 4:00 del sábado 2 (Decreto 0249 de 2026, con excepciones por oficio). Antes, pico y placa: placas 2 y 3, de 7:30 a 19:00.",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2027-01-01",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna en todo el día, hasta las 4:00 del sábado 2 (Decreto 0249 de 2026, con excepciones por oficio).",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2027-01-04",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna desde las 6:00, hasta las 4:00 del jueves 7 (Decreto 0249 de 2026, con excepciones por oficio).",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2027-01-05",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna en todo el día, hasta las 4:00 del jueves 7 (Decreto 0249 de 2026, con excepciones por oficio).",
+     "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
+    },
+    {
+     "date": "2027-01-06",
+     "action": "unconfirmed",
+     "kinds": [
+      "moto"
+     ],
+     "note": "Motos: no circula ninguna en todo el día, hasta las 4:00 del jueves 7 (Decreto 0249 de 2026, con excepciones por oficio).",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
     }
    ]
@@ -3397,5 +3457,5 @@
    ]
   }
  ],
- "version": 2026122301
+ "version": 2026122302
 }
