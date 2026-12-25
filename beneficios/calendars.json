@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026121601,
- "published": "2026-12-16",
+ "version": 2026122501,
+ "published": "2026-12-25",
  "countries": [
   {
    "code": "BR",
@@ -32,69 +32,213 @@
      "official_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia",
      "calendars": [
       {
-       "id": "br_bolsa_familia_2026",
-       "source_url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pagamento-antecipado-para-10-de-dezembro",
-       "source_title": "Bolsa Família terá pagamento antecipado para 10 de dezembro (MDS)",
-       "published": "2026-12-02",
-       "valid_from": "2026-10-01",
-       "valid_to": "2026-12-23",
-       "last_verified": "2026-12-03",
+       "id": "br_bolsa_familia_2027",
+       "source_url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis",
+       "source_title": "Bolsa Família terá calendário de pagamentos concentrado em quatro dias úteis (MDS)",
+       "published": "2026-12-23",
+       "valid_from": "2027-01-01",
+       "valid_to": "2027-12-31",
+       "last_verified": "2026-12-25",
        "status": "official",
        "payments": [
         {
-         "period": "2026-10",
+         "period": "2027-01",
+         "label": "Janeiro",
+         "by_key": {
+          "1": "2027-01-18",
+          "2": "2027-01-19",
+          "3": "2027-01-20",
+          "4": "2027-01-21",
+          "5": "2027-01-21",
+          "6": "2027-01-21",
+          "7": "2027-01-21",
+          "8": "2027-01-21",
+          "9": "2027-01-21",
+          "0": "2027-01-21"
+         }
+        },
+        {
+         "period": "2027-02",
+         "label": "Fevereiro",
+         "by_key": {
+          "1": "2027-02-15",
+          "2": "2027-02-16",
+          "3": "2027-02-17",
+          "4": "2027-02-18",
+          "5": "2027-02-18",
+          "6": "2027-02-18",
+          "7": "2027-02-18",
+          "8": "2027-02-18",
+          "9": "2027-02-18",
+          "0": "2027-02-18"
+         }
+        },
+        {
+         "period": "2027-03",
+         "label": "Março",
+         "by_key": {
+          "1": "2027-03-16",
+          "2": "2027-03-16",
+          "3": "2027-03-17",
+          "4": "2027-03-17",
+          "5": "2027-03-17",
+          "6": "2027-03-18",
+          "7": "2027-03-18",
+          "8": "2027-03-18",
+          "9": "2027-03-19",
+          "0": "2027-03-19"
+         }
+        },
+        {
+         "period": "2027-04",
+         "label": "Abril",
+         "by_key": {
+          "1": "2027-04-13",
+          "2": "2027-04-13",
+          "3": "2027-04-14",
+          "4": "2027-04-14",
+          "5": "2027-04-14",
+          "6": "2027-04-15",
+          "7": "2027-04-15",
+          "8": "2027-04-15",
+          "9": "2027-04-16",
+          "0": "2027-04-16"
+         }
+        },
+        {
+         "period": "2027-05",
+         "label": "Maio",
+         "by_key": {
+          "1": "2027-05-18",
+          "2": "2027-05-18",
+          "3": "2027-05-19",
+          "4": "2027-05-19",
+          "5": "2027-05-19",
+          "6": "2027-05-20",
+          "7": "2027-05-20",
+          "8": "2027-05-20",
+          "9": "2027-05-21",
+          "0": "2027-05-21"
+         }
+        },
+        {
+         "period": "2027-06",
+         "label": "Junho",
+         "by_key": {
+          "1": "2027-06-15",
+          "2": "2027-06-15",
+          "3": "2027-06-16",
+          "4": "2027-06-16",
+          "5": "2027-06-16",
+          "6": "2027-06-17",
+          "7": "2027-06-17",
+          "8": "2027-06-17",
+          "9": "2027-06-18",
+          "0": "2027-06-18"
+         }
+        },
+        {
+         "period": "2027-07",
+         "label": "Julho",
+         "by_key": {
+          "1": "2027-07-13",
+          "2": "2027-07-13",
+          "3": "2027-07-14",
+          "4": "2027-07-14",
+          "5": "2027-07-14",
+          "6": "2027-07-15",
+          "7": "2027-07-15",
+          "8": "2027-07-15",
+          "9": "2027-07-16",
+          "0": "2027-07-16"
+         }
+        },
+        {
+         "period": "2027-08",
+         "label": "Agosto",
+         "by_key": {
+          "1": "2027-08-17",
+          "2": "2027-08-17",
+          "3": "2027-08-18",
+          "4": "2027-08-18",
+          "5": "2027-08-18",
+          "6": "2027-08-19",
+          "7": "2027-08-19",
+          "8": "2027-08-19",
+          "9": "2027-08-20",
+          "0": "2027-08-20"
+         }
+        },
+        {
+         "period": "2027-09",
+         "label": "Setembro",
+         "by_key": {
+          "1": "2027-09-14",
+          "2": "2027-09-14",
+          "3": "2027-09-15",
+          "4": "2027-09-15",
+          "5": "2027-09-15",
+          "6": "2027-09-16",
+          "7": "2027-09-16",
+          "8": "2027-09-16",
+          "9": "2027-09-17",
+          "0": "2027-09-17"
+         }
+        },
+        {
+         "period": "2027-10",
          "label": "Outubro",
          "by_key": {
-          "1": "2026-10-19",
-          "2": "2026-10-20",
-          "3": "2026-10-21",
-          "4": "2026-10-21",
-          "5": "2026-10-21",
-          "6": "2026-10-21",
-          "7": "2026-10-21",
-          "8": "2026-10-21",
-          "9": "2026-10-21",
-          "0": "2026-10-21"
+          "1": "2027-10-19",
+          "2": "2027-10-19",
+          "3": "2027-10-20",
+          "4": "2027-10-20",
+          "5": "2027-10-20",
+          "6": "2027-10-21",
+          "7": "2027-10-21",
+          "8": "2027-10-21",
+          "9": "2027-10-22",
+          "0": "2027-10-22"
          }
         },
         {
-         "period": "2026-11",
+         "period": "2027-11",
          "label": "Novembro",
          "by_key": {
-          "1": "2026-11-16",
-          "2": "2026-11-17",
-          "3": "2026-11-18",
-          "4": "2026-11-18",
-          "5": "2026-11-18",
-          "6": "2026-11-18",
-          "7": "2026-11-18",
-          "8": "2026-11-18",
-          "9": "2026-11-18",
-          "0": "2026-11-18"
+          "1": "2027-11-16",
+          "2": "2027-11-16",
+          "3": "2027-11-17",
+          "4": "2027-11-17",
+          "5": "2027-11-17",
+          "6": "2027-11-18",
+          "7": "2027-11-18",
+          "8": "2027-11-18",
+          "9": "2027-11-19",
+          "0": "2027-11-19"
          }
         },
         {
-         "period": "2026-12",
+         "period": "2027-12",
          "label": "Dezembro",
          "by_key": {
-          "1": "2026-12-10",
-          "2": "2026-12-10",
-          "3": "2026-12-10",
-          "4": "2026-12-10",
-          "5": "2026-12-10",
-          "6": "2026-12-10",
-          "7": "2026-12-10",
-          "8": "2026-12-10",
-          "9": "2026-12-10",
-          "0": "2026-12-10"
+          "1": "2027-12-14",
+          "2": "2027-12-14",
+          "3": "2027-12-15",
+          "4": "2027-12-15",
+          "5": "2027-12-15",
+          "6": "2027-12-16",
+          "7": "2027-12-16",
+          "8": "2027-12-16",
+          "9": "2027-12-17",
+          "0": "2027-12-17"
          }
         }
        ],
        "notes": [
         "A data depende do último dígito do NIS do responsável familiar, impresso no cartão.",
-        "Em outubro e novembro de 2026 o calendário foi unificado (medida do MDS por causa do El Niño, anunciada em 19/10/2026): NIS final 1 no primeiro dia, final 2 no segundo dia e finais 3 a 9 e 0 juntos no terceiro dia.",
-        "Em dezembro de 2026 o pagamento é antecipado e unificado: todas as famílias podem movimentar o valor a partir de 10/12, qualquer que seja o final do NIS (MDS, 02/12/2026).",
-        "Em municípios com situação de emergência ou calamidade pública reconhecida pelo Governo Federal, o pagamento pode ser unificado no primeiro dia do calendário do mês.",
+        "Em 2027 os pagamentos são feitos em quatro dias úteis seguidos, em vez de dez.",
+        "Janeiro e fevereiro de 2027 são meses de transição: NIS final 1, 2 e 3 em dias separados, finais 4 a 9 e 0 juntos no quarto dia.",
+        "A partir de março de 2027: finais 1 e 2 no primeiro dia, 3, 4 e 5 no segundo, 6, 7 e 8 no terceiro, 9 e 0 no quarto.",
         "Confira data e valor no app Bolsa Família ou Caixa Tem. Dúvidas: Disque Social 121 ou Caixa 111."
        ]
       }

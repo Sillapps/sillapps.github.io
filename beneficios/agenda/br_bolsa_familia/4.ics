@@ -8,42 +8,159 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:br_bolsa_familia-4-2026-10@sillapps.com
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
+UID:br_bolsa_familia-4-2027-01@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Janeiro\nNão é um app do governo.\nFonte oficial: https://www
+ .gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-ca
+ lendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-02@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Fevereiro\nNão é um app do governo.\nFonte oficial: https://w
+ ww.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-
+ calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-03@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Março\nNão é um app do governo.\nFonte oficial: https://www.
+ gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-cal
+ endario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-04@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Abril\nNão é um app do governo.\nFonte oficial: https://www.g
+ ov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-cale
+ ndario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-05@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Maio\nNão é um app do governo.\nFonte oficial: https://www.go
+ v.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-calen
+ dario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-06@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Junho\nNão é um app do governo.\nFonte oficial: https://www.g
+ ov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-cale
+ ndario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-07@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Julho\nNão é um app do governo.\nFonte oficial: https://www.g
+ ov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-cale
+ ndario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-08@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Agosto\nNão é um app do governo.\nFonte oficial: https://www.
+ gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-cal
+ endario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-09@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Pagamento Bolsa Família
+DESCRIPTION:Setembro\nNão é um app do governo.\nFonte oficial: https://ww
+ w.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-c
+ alendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br_bolsa_familia-4-2027-10@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
 SUMMARY:Pagamento Bolsa Família
 DESCRIPTION:Outubro\nNão é um app do governo.\nFonte oficial: https://www
- .gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pa
- gamento-antecipado-para-10-de-dezembro
+ .gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-ca
+ lendario-de-pagamentos-concentrado-em-quatro-dias-uteis
 URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
- amilia-tera-pagamento-antecipado-para-10-de-dezembro
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:br_bolsa_familia-4-2026-11@sillapps.com
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+UID:br_bolsa_familia-4-2027-11@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:Pagamento Bolsa Família
 DESCRIPTION:Novembro\nNão é um app do governo.\nFonte oficial: https://ww
- w.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-p
- agamento-antecipado-para-10-de-dezembro
+ w.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-c
+ alendario-de-pagamentos-concentrado-em-quatro-dias-uteis
 URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
- amilia-tera-pagamento-antecipado-para-10-de-dezembro
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:br_bolsa_familia-4-2026-12@sillapps.com
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+UID:br_bolsa_familia-4-2027-12@sillapps.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Pagamento Bolsa Família
 DESCRIPTION:Dezembro\nNão é um app do governo.\nFonte oficial: https://ww
- w.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-p
- agamento-antecipado-para-10-de-dezembro
+ w.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-c
+ alendario-de-pagamentos-concentrado-em-quatro-dias-uteis
 URL:https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-f
- amilia-tera-pagamento-antecipado-para-10-de-dezembro
+ amilia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
