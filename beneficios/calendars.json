@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122501,
+ "version": 2026122502,
  "published": "2026-12-25",
  "countries": [
   {
@@ -15,7 +15,7 @@
      "name": "Bolsa Família",
      "short_name": "Bolsa Família",
      "agency": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)",
-     "summary": "Últimos 10 dias úteis do mês, pelo final do NIS.",
+     "summary": "Quatro dias úteis por mês, pelo final do NIS.",
      "key": "nis_last_digit",
      "key_values": [
       "1",
