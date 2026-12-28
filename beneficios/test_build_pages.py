@@ -112,10 +112,13 @@ class Pages(unittest.TestCase):
             self.assertIn(latest, after)
 
     def test_nothing_ahead_keeps_the_latest_payment_in_view(self):
-        doc = render("calendario-bolsa-familia")
+        # A date after every published payment, so the test holds when a new year is added.
+        dates = re.findall(r"\d{4}-\d{2}-\d{2}", json.dumps([c["payments"] for c in PROGRAMS["br_bolsa_familia"]["calendars"]]))
+        last = dt.date.fromisoformat(max(dates))
+        doc = render("calendario-bolsa-familia", last + dt.timedelta(days=1))
         self.assertIn(bp.TEXT["pt"]["latest"], doc)
         head = doc.split("<details")[0]
-        self.assertIn("10 de dezembro", text(head))
+        self.assertIn(f"{last.day} de dezembro", text(head))
 
     def test_unpublished_round_shows_the_expected_text(self):
         doc = text(render("calendario-becas-bienestar"))
