@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "published": "2026-12-24",
+ "published": "2026-12-28",
  "countries": [
   {
    "id": "CO",
@@ -116,7 +116,7 @@
      "valid_to": "2026-12-31",
      "decree": "Decreto 003 de 2023, compilado en el Decreto 652 de 2025",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
-     "last_verified": "2026-12-24",
+     "last_verified": "2026-12-28",
      "summary": "Lunes a viernes hábiles, 6:00–21:00. Días impares no circulan placas terminadas en 6, 7, 8, 9 y 0; días pares, 1, 2, 3, 4 y 5.",
      "type": "parity",
      "weekdays": [
@@ -181,6 +181,51 @@
       "car"
      ],
      "note": "La Alcaldía de Bogotá levantó el pico y placa para vehículos particulares este jueves 31 de diciembre.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
+    },
+    {
+     "date": "2027-01-04",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
+    },
+    {
+     "date": "2027-01-05",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
+    },
+    {
+     "date": "2027-01-06",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
+    },
+    {
+     "date": "2027-01-07",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
+    },
+    {
+     "date": "2027-01-08",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
     }
    ],
@@ -270,6 +315,60 @@
      "date": "2026-12-27",
      "title": "Pico y placa regional",
      "text": "Último día del puente festivo de Navidad: la Alcaldía de Bogotá confirmó el pico y placa regional. Si entras a Bogotá por uno de los 9 corredores del plan retorno: de 12:00 a 16:00 solo entran placas terminadas en número par (0, 2, 4, 6, 8) y de 16:00 a 20:00 solo placas impares (1, 3, 5, 7, 9). Motos y eléctricos e híbridos inscritos están exentos; el Pico y Placa Solidario no exime.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
+     "regional": {
+      "kinds": [
+       "car"
+      ],
+      "odd": [
+       [
+        "12:00",
+        "16:00"
+       ]
+      ],
+      "even": [
+       [
+        "16:00",
+        "20:00"
+       ]
+      ],
+      "exempt_fuels": [
+       "electric"
+      ],
+      "announced": true
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Pico y placa regional",
+     "text": "Último día del puente festivo de Año Nuevo: la Alcaldía de Bogotá confirmó el pico y placa regional. Si entras a Bogotá por uno de los 9 corredores del plan retorno: de 12:00 a 16:00 solo entran placas terminadas en número par (0, 2, 4, 6, 8) y de 16:00 a 20:00 solo placas impares (1, 3, 5, 7, 9). Motos y eléctricos e híbridos inscritos están exentos; el Pico y Placa Solidario no exime.",
+     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
+     "regional": {
+      "kinds": [
+       "car"
+      ],
+      "odd": [
+       [
+        "12:00",
+        "16:00"
+       ]
+      ],
+      "even": [
+       [
+        "16:00",
+        "20:00"
+       ]
+      ],
+      "exempt_fuels": [
+       "electric"
+      ],
+      "announced": true
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "title": "Pico y placa regional",
+     "text": "Último día del puente festivo de Reyes: la Alcaldía de Bogotá confirmó el pico y placa regional. Si entras a Bogotá por uno de los 9 corredores del plan retorno: de 12:00 a 16:00 solo entran placas terminadas en número par (0, 2, 4, 6, 8) y de 16:00 a 20:00 solo placas impares (1, 3, 5, 7, 9). Motos y eléctricos e híbridos inscritos están exentos; el Pico y Placa Solidario no exime.",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
      "regional": {
       "kinds": [
@@ -658,7 +757,7 @@
      "valid_to": "2026-12-31",
      "decree": "Resolución DTB 854 de 2025",
      "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf",
-     "last_verified": "2026-09-26",
+     "last_verified": "2026-12-28",
      "summary": "Lunes a viernes 6:00–20:00: lunes 5 y 6, martes 7 y 8, miércoles 9 y 0, jueves 1 y 2, viernes 3 y 4. Sábados 9:00–13:00 por rotación.",
      "days": {
       "1": [
@@ -733,6 +832,74 @@
      ],
      "type": "weekday"
     }
+   ],
+   "overrides": [
+    {
+     "date": "2026-12-28",
+     "action": "free",
+     "note": "Pico y placa suspendido del 28 al 31 de diciembre para particulares (Resolución 804 de 2026). Floridablanca, Girón y Piedecuesta también lo suspendieron.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2026-12-29",
+     "action": "free",
+     "note": "Pico y placa suspendido del 28 al 31 de diciembre para particulares (Resolución 804 de 2026). Floridablanca, Girón y Piedecuesta también lo suspendieron.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "action": "free",
+     "note": "Pico y placa suspendido del 28 al 31 de diciembre para particulares (Resolución 804 de 2026). Floridablanca, Girón y Piedecuesta también lo suspendieron.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2026-12-31",
+     "action": "free",
+     "note": "Pico y placa suspendido del 28 al 31 de diciembre para particulares (Resolución 804 de 2026). Floridablanca, Girón y Piedecuesta también lo suspendieron.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-02",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-04",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-05",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-06",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-07",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-08",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    },
+    {
+     "date": "2027-01-09",
+     "action": "unconfirmed",
+     "note": "La Dirección de Tránsito anunció que el pico y placa vuelve el martes 12 de enero. Falta la resolución de 2027 con la nueva rotación.",
+     "source_url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf"
+    }
    ]
   },
   {
@@ -753,10 +920,10 @@
       "moto"
      ],
      "valid_from": "2024-04-26",
-     "valid_to": "2026-12-31",
+     "valid_to": "2027-02-28",
      "decree": "Decreto 0212 de 2024",
      "source_url": "https://cucuta.gov.co/wp-content/uploads/2024/04/DTO.-0212-2024.pdf",
-     "last_verified": "2026-09-26",
+     "last_verified": "2026-12-28",
      "summary": "Lunes a viernes hábiles: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0. Placas del área metropolitana: 7:00–8:30, 11:30–14:30 y 17:30–19:30; otras placas: 7:00–20:00.",
      "days": {
       "1": [
@@ -1015,16 +1182,106 @@
     {
      "id": "manizales-sin-pyp",
      "kinds": [
-      "car",
+      "car"
+     ],
+     "valid_from": "2026-09-16",
+     "valid_to": "2026-11-02",
+     "decree": "Sin pico y placa para particulares (medida temporal levantada el 16 de septiembre de 2026)",
+     "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/",
+     "last_verified": "2026-12-28",
+     "summary": "Manizales no tiene pico y placa para vehículos particulares. Los taxis sí tienen restricción.",
+     "type": "none"
+    },
+    {
+     "id": "manizales-2026-d0402",
+     "kinds": [
+      "car"
+     ],
+     "valid_from": "2026-11-03",
+     "valid_to": "2026-12-31",
+     "decree": "Decreto 0357 de 2026 (28 de octubre), prorrogado por el Decreto 0402 de 2026 (27 de noviembre)",
+     "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/",
+     "last_verified": "2026-12-28",
+     "summary": "Lunes a viernes hábiles, 6:00–20:00, por el último dígito: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0.",
+     "days": {
+      "1": [
+       1,
+       2
+      ],
+      "2": [
+       3,
+       4
+      ],
+      "3": [
+       5,
+       6
+      ],
+      "4": [
+       7,
+       8
+      ],
+      "5": [
+       9,
+       0
+      ]
+     },
+     "hours": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "exempt_fuels": [
+      "electric"
+     ],
+     "zone": "Vías municipales de toda la ciudad; no aplica en las vías nacionales, como la Panamericana.",
+     "notes": [
+      "Medida temporal por obras: rige del 3 de noviembre al 30 de diciembre de 2026. El enlace oficial es el anuncio de septiembre, anterior a estos decretos.",
+      "Los híbridos sí tienen restricción; solo los 100 % eléctricos están exentos."
+     ],
+     "type": "weekday"
+    },
+    {
+     "id": "manizales-motos-sin-pyp",
+     "kinds": [
       "moto"
      ],
      "valid_from": "2026-09-16",
      "valid_to": "2026-12-31",
-     "decree": "Sin pico y placa para particulares (medida temporal levantada el 16 de septiembre de 2026)",
+     "decree": "Decreto 0357 de 2026, art. 4: motocicletas exceptuadas",
      "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/",
-     "last_verified": "2026-09-26",
-     "summary": "Manizales no tiene pico y placa para vehículos particulares. Los taxis sí tienen restricción.",
+     "last_verified": "2026-12-28",
+     "summary": "Las motos no tienen pico y placa en Manizales.",
      "type": "none"
+    }
+   ],
+   "overrides": [
+    {
+     "date": "2026-12-07",
+     "action": "free",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía de Manizales no aplica el pico y placa este día.",
+     "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/"
+    },
+    {
+     "date": "2026-12-24",
+     "action": "free",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía de Manizales no aplica el pico y placa este día.",
+     "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/"
+    },
+    {
+     "date": "2026-12-31",
+     "action": "free",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía de Manizales no aplica el pico y placa este día.",
+     "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/"
     }
    ]
   },
@@ -2528,7 +2785,7 @@
     {
      "date": "2027-01-04",
      "action": "unconfirmed",
-     "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
+     "note": "Carnaval de Negros y Blancos: el Decreto 0252 de 2026 declara cívicos el 5 y 6 de enero, pero no dice nada del pico y placa. Confírmalo en la fuente oficial.",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
      "kinds": [
       "car"
@@ -2537,7 +2794,7 @@
     {
      "date": "2027-01-05",
      "action": "unconfirmed",
-     "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
+     "note": "Carnaval de Negros y Blancos: el Decreto 0252 de 2026 declara cívicos el 5 y 6 de enero, pero no dice nada del pico y placa. Confírmalo en la fuente oficial.",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
      "kinds": [
       "car"
@@ -2546,7 +2803,7 @@
     {
      "date": "2027-01-06",
      "action": "unconfirmed",
-     "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
+     "note": "Carnaval de Negros y Blancos: el Decreto 0252 de 2026 declara cívicos el 5 y 6 de enero, pero no dice nada del pico y placa. Confírmalo en la fuente oficial.",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026",
      "kinds": [
       "car"
@@ -2555,7 +2812,7 @@
     {
      "date": "2027-01-07",
      "action": "unconfirmed",
-     "note": "Carnaval de Negros y Blancos: otros años la Alcaldía decretó días cívicos y medidas especiales de movilidad. Confírmalo en la fuente oficial.",
+     "note": "Carnaval de Negros y Blancos: el Decreto 0252 de 2026 declara cívicos el 5 y 6 de enero, pero no dice nada del pico y placa. Confírmalo en la fuente oficial.",
      "source_url": "https://www.pasto.gov.co/index.php/decretos-2026"
     },
     {
@@ -2643,7 +2900,7 @@
      "valid_to": "2026-12-31",
      "decree": "Decreto 213 de 2026 (8 de mayo), prorrogado por el Decreto 542 de 2026 (5 de noviembre)",
      "source_url": "https://www.santamarta.gov.co/sites/default/files/decretos_no._213_del_08_de_mayo_de_2026.pdf",
-     "last_verified": "2026-11-16",
+     "last_verified": "2026-12-28",
      "summary": "Lunes a viernes hábiles: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0. Placas de Santa Marta: 7:00–9:00, 11:30–14:00 y 17:00–20:00; otras placas: 7:00–20:00.",
      "days": {
       "1": [
@@ -2994,5 +3251,5 @@
    ]
   }
  ],
- "version": 2026122401
+ "version": 2026122801
 }
