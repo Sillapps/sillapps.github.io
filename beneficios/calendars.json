@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026122502,
- "published": "2026-12-25",
+ "version": 2026122801,
+ "published": "2026-12-28",
  "countries": [
   {
    "code": "BR",
@@ -759,7 +759,7 @@
      "name": "Abono Salarial PIS/Pasep",
      "short_name": "Abono PIS/Pasep",
      "agency": "Ministério do Trabalho e Emprego (MTE) / Codefat, pago pela Caixa (PIS) e pelo Banco do Brasil (Pasep)",
-     "summary": "Abono salarial 2026, pelo mês de nascimento.",
+     "summary": "Abono salarial 2027, pelo mês de nascimento.",
      "key": "birth_month",
      "key_values": [
       "1",
@@ -778,81 +778,82 @@
      "official_url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/abono-salarial",
      "calendars": [
       {
-       "id": "br_abono_salarial_2026",
-       "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/abono-salarial",
-       "source_title": "Abono Salarial: calendário de pagamento 2026 (Ministério do Trabalho e Emprego)",
-       "published": "2025-12-31",
-       "valid_from": "2026-02-16",
-       "valid_to": "2026-12-30",
-       "last_verified": "2026-12-15",
+       "id": "br_abono_salarial_2027",
+       "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores",
+       "source_title": "Abono Salarial 2027: calendário de pagamento (Ministério do Trabalho e Emprego, 9/12/2026)",
+       "published": "2026-12-09",
+       "valid_from": "2027-02-15",
+       "valid_to": "2027-12-30",
+       "last_verified": "2026-12-28",
        "status": "official",
        "payments": [
         {
-         "period": "2026",
-         "label": "Abono salarial 2026 (ano-base 2024)",
+         "period": "2027",
+         "label": "Abono salarial 2027 (ano-base 2025)",
          "by_key": {
           "1": {
-           "from": "2026-02-16",
-           "to": "2026-12-30"
+           "from": "2027-02-15",
+           "to": "2027-12-30"
           },
           "2": {
-           "from": "2026-03-16",
-           "to": "2026-12-30"
+           "from": "2027-03-15",
+           "to": "2027-12-30"
           },
           "3": {
-           "from": "2026-04-15",
-           "to": "2026-12-30"
+           "from": "2027-04-15",
+           "to": "2027-12-30"
           },
           "4": {
-           "from": "2026-04-15",
-           "to": "2026-12-30"
+           "from": "2027-04-15",
+           "to": "2027-12-30"
           },
           "5": {
-           "from": "2026-05-15",
-           "to": "2026-12-30"
+           "from": "2027-05-17",
+           "to": "2027-12-30"
           },
           "6": {
-           "from": "2026-05-15",
-           "to": "2026-12-30"
+           "from": "2027-05-17",
+           "to": "2027-12-30"
           },
           "7": {
-           "from": "2026-06-15",
-           "to": "2026-12-30"
+           "from": "2027-06-15",
+           "to": "2027-12-30"
           },
           "8": {
-           "from": "2026-06-15",
-           "to": "2026-12-30"
+           "from": "2027-06-15",
+           "to": "2027-12-30"
           },
           "9": {
-           "from": "2026-07-15",
-           "to": "2026-12-30"
+           "from": "2027-07-15",
+           "to": "2027-12-30"
           },
           "10": {
-           "from": "2026-07-15",
-           "to": "2026-12-30"
+           "from": "2027-07-15",
+           "to": "2027-12-30"
           },
           "11": {
-           "from": "2026-08-17",
-           "to": "2026-12-30"
+           "from": "2027-08-16",
+           "to": "2027-12-30"
           },
           "12": {
-           "from": "2026-08-17",
-           "to": "2026-12-30"
+           "from": "2027-08-16",
+           "to": "2027-12-30"
           }
          }
         }
        ],
        "notes": [
         "Calendário único pelo mês de nascimento, igual para PIS (Caixa) e Pasep (Banco do Brasil).",
-        "Ano-base 2024: quem trabalhou com carteira assinada em 2024 e cumpre as regras do programa.",
-        "O saque fica disponível a partir da data indicada até 30/12/2026.",
-        "Consulte se tem direito na Carteira de Trabalho Digital ou no gov.br."
+        "Ano-base 2025: para quem trabalhou pelo menos 30 dias em 2025 e cumpre as regras do programa.",
+        "O saque fica disponível a partir da data indicada até 30/12/2027.",
+        "Consulta do valor e da data a partir de 5/02/2027 na Carteira de Trabalho Digital ou no gov.br.",
+        "O abono de 2026 (ano-base 2024) pode ser sacado até 30/12/2026."
        ]
       }
      ],
      "notes": [],
      "next_label": "",
-     "day_note": "Só para quem tem direito ao abono de 2026.",
+     "day_note": "Só para quem tem direito ao abono de 2027.",
      "pending": []
     },
     {

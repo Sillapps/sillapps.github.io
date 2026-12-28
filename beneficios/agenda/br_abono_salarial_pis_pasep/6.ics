@@ -8,16 +8,18 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:br_abono_salarial_pis_pasep-6-2026@sillapps.com
-DTSTAMP:20251231T000000Z
-DTSTART;VALUE=DATE:20260515
-DTEND;VALUE=DATE:20261231
+UID:br_abono_salarial_pis_pasep-6-2027@sillapps.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20271231
 SUMMARY:Pagamento Abono PIS/Pasep
-DESCRIPTION:Abono salarial 2026 (ano-base 2024)\nNão é um app do governo.
- \nFonte oficial: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trab
- alhador/abono-salarial
-URL:https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/abono-
- salarial
+DESCRIPTION:Abono salarial 2027 (ano-base 2025)\nNão é um app do governo.
+ \nFonte oficial: https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-co
+ nteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevere
+ iro-a-25-4-milhoes-de-trabalhadores
+URL:https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/de
+ zembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-mil
+ hoes-de-trabalhadores
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
