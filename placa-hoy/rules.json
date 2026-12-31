@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "published": "2026-12-28",
+ "published": "2026-12-31",
  "countries": [
   {
    "id": "CO",
@@ -649,6 +649,53 @@
      "summary": "Las motos no tienen pico y placa en Cali.",
      "type": "none"
     }
+   ],
+   "overrides": [
+    {
+     "date": "2027-01-04",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció la rotación de 2027, de 6:00 a 19:00: lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6. Del 4 al 8 de enero hay jornada pedagógica. Falta el decreto firmado.",
+     "source_url": "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/"
+    },
+    {
+     "date": "2027-01-05",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció la rotación de 2027, de 6:00 a 19:00: lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6. Del 4 al 8 de enero hay jornada pedagógica. Falta el decreto firmado.",
+     "source_url": "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/"
+    },
+    {
+     "date": "2027-01-06",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció la rotación de 2027, de 6:00 a 19:00: lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6. Del 4 al 8 de enero hay jornada pedagógica. Falta el decreto firmado.",
+     "source_url": "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/"
+    },
+    {
+     "date": "2027-01-07",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció la rotación de 2027, de 6:00 a 19:00: lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6. Del 4 al 8 de enero hay jornada pedagógica. Falta el decreto firmado.",
+     "source_url": "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/"
+    },
+    {
+     "date": "2027-01-08",
+     "action": "unconfirmed",
+     "kinds": [
+      "car"
+     ],
+     "note": "La Alcaldía anunció la rotación de 2027, de 6:00 a 19:00: lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6. Del 4 al 8 de enero hay jornada pedagógica. Falta el decreto firmado.",
+     "source_url": "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/"
+    }
    ]
   },
   {
@@ -1252,6 +1299,20 @@
      "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/",
      "last_verified": "2026-12-28",
      "summary": "Las motos no tienen pico y placa en Manizales.",
+     "type": "none"
+    },
+    {
+     "id": "manizales-feria-2027",
+     "kinds": [
+      "car",
+      "moto"
+     ],
+     "valid_from": "2027-01-01",
+     "valid_to": "2027-01-11",
+     "decree": "Fin de la medida temporal el 30 de diciembre de 2026 (anuncio de la Alcaldía, 29 de diciembre)",
+     "source_url": "https://centrodeinformacion.manizales.gov.co/manizales-levanta-el-pico-y-placa-temporal-desde-este-miercoles-16-de-septiembre/",
+     "last_verified": "2026-12-31",
+     "summary": "Sin pico y placa hasta el lunes 11 de enero, durante la Feria de Manizales. La Alcaldía decidirá después si vuelve desde el martes 12 de enero.",
      "type": "none"
     }
    ],
@@ -3251,5 +3312,5 @@
    ]
   }
  ],
- "version": 2026122801
+ "version": 2026123101
 }
