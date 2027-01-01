@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 2026122801,
- "published": "2026-12-28",
+ "version": 2027010101,
+ "published": "2027-01-01",
  "countries": [
   {
    "code": "BR",
@@ -846,8 +846,7 @@
         "Calendário único pelo mês de nascimento, igual para PIS (Caixa) e Pasep (Banco do Brasil).",
         "Ano-base 2025: para quem trabalhou pelo menos 30 dias em 2025 e cumpre as regras do programa.",
         "O saque fica disponível a partir da data indicada até 30/12/2027.",
-        "Consulta do valor e da data a partir de 5/02/2027 na Carteira de Trabalho Digital ou no gov.br.",
-        "O abono de 2026 (ano-base 2024) pode ser sacado até 30/12/2026."
+        "Consulta do valor e da data a partir de 5/02/2027 na Carteira de Trabalho Digital ou no gov.br."
        ]
       }
      ],
@@ -2172,33 +2171,7 @@
      "key": "none",
      "key_values": [],
      "official_url": "https://www.sanews.gov.za/south-africa/public-comment-sought-special-covid-19-srd-amendments",
-     "calendars": [
-      {
-       "id": "za_srd_2026_12",
-       "source_url": "https://www.facebook.com/photo/?fbid=1587954376694318",
-       "source_title": "SASSA official post 'COVID-19 SRD payment dates' for December 2026 (SASSA News on Facebook, 14 December 2026)",
-       "published": "2026-12-14",
-       "valid_from": "2026-12-01",
-       "valid_to": "2026-12-31",
-       "last_verified": "2026-12-16",
-       "status": "official",
-       "payments": [
-        {
-         "period": "2026-12",
-         "label": "December 2026",
-         "all": {
-          "from": "2026-12-22",
-          "to": "2026-12-23"
-         }
-        }
-       ],
-       "notes": [
-        "SASSA pays the December 2026 SRD grant on 22 and 23 December 2026.",
-        "The SRD grant is R370 per month and is extended until 31 March 2027.",
-        "Only approved applicants are paid for a month. Check your own pay date and status on srd.sassa.gov.za."
-       ]
-      }
-     ],
+     "calendars": [],
      "notes": [],
      "next_label": "",
      "day_note": "",
