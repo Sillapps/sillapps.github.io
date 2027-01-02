@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "published": "2027-01-01",
+ "published": "2027-01-02",
  "countries": [
   {
    "id": "CO",
@@ -92,7 +92,7 @@
     "2",
     "none"
    ],
-   "source_url": "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-07-01_DGCA.pdf"
+   "source_url": "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-12-31_DGCA.pdf"
   }
  },
  "cities": [
@@ -113,10 +113,10 @@
       "car"
      ],
      "valid_from": "2023-01-10",
-     "valid_to": "2026-12-31",
+     "valid_to": "2027-01-31",
      "decree": "Decreto 003 de 2023, compilado en el Decreto 652 de 2025",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
-     "last_verified": "2026-12-28",
+     "last_verified": "2027-01-02",
      "summary": "Lunes a viernes hábiles, 6:00–21:00. Días impares no circulan placas terminadas en 6, 7, 8, 9 y 0; días pares, 1, 2, 3, 4 y 5.",
      "type": "parity",
      "weekdays": [
@@ -165,10 +165,10 @@
       "moto"
      ],
      "valid_from": "2023-01-10",
-     "valid_to": "2026-12-31",
+     "valid_to": "2027-01-31",
      "decree": "Decreto 003 de 2023, compilado en el Decreto 652 de 2025",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026",
-     "last_verified": "2026-12-14",
+     "last_verified": "2027-01-02",
      "summary": "Las motos no tienen pico y placa en Bogotá.",
      "type": "none"
     }
@@ -181,51 +181,6 @@
       "car"
      ],
      "note": "La Alcaldía de Bogotá levantó el pico y placa para vehículos particulares este jueves 31 de diciembre.",
-     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
-    },
-    {
-     "date": "2027-01-04",
-     "action": "unconfirmed",
-     "kinds": [
-      "car"
-     ],
-     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
-     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
-    },
-    {
-     "date": "2027-01-05",
-     "action": "unconfirmed",
-     "kinds": [
-      "car"
-     ],
-     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
-     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
-    },
-    {
-     "date": "2027-01-06",
-     "action": "unconfirmed",
-     "kinds": [
-      "car"
-     ],
-     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
-     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
-    },
-    {
-     "date": "2027-01-07",
-     "action": "unconfirmed",
-     "kinds": [
-      "car"
-     ],
-     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
-     "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
-    },
-    {
-     "date": "2027-01-08",
-     "action": "unconfirmed",
-     "kinds": [
-      "car"
-     ],
-     "note": "La Alcaldía anunció que el pico y placa sigue la primera semana de enero, de 6:00 a 21:00, pero falta el calendario oficial con las placas de cada día.",
      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/pico-y-placa-bogota-vehiculos-particulares-1-30-de-noviembre-de-2026"
     }
    ],
@@ -3120,6 +3075,98 @@
       "Aplica también en días festivos, salvo aviso de suspensión.",
       "En contingencia ambiental (Fase I) no circulan todos los holograma 2, foráneos, pase turístico y placas sin números; holograma 1 según paridad del comunicado; 0 y 00 según engomado. Exentos y eléctricos circulan."
      ]
+    },
+    {
+     "id": "cdmx-hnc-2027s1",
+     "kinds": [
+      "car"
+     ],
+     "valid_from": "2027-01-01",
+     "valid_to": "2027-06-30",
+     "decree": "Programa Hoy No Circula (Gaceta Oficial, 19 de junio de 2014) y Programa de Verificación, 1.er semestre 2027",
+     "source_url": "https://www.gob.mx/comisionambiental/prensa/el-programa-hoy-no-circula-que-aplica-en-la-zona-metropolitana-del-valle-de-mexico?idiom=es",
+     "last_verified": "2027-01-02",
+     "summary": "Lunes a sábado, 5:00–22:00. Holograma 1: día de su engomado y dos sábados al mes. Holograma 2 o sin holograma: día del engomado y todos los sábados. Exento, 00 y 0 circulan diario.",
+     "type": "hnc",
+     "days": {
+      "1": [
+       5,
+       6
+      ],
+      "2": [
+       7,
+       8
+      ],
+      "3": [
+       3,
+       4
+      ],
+      "4": [
+       1,
+       2
+      ],
+      "5": [
+       9,
+       0
+      ]
+     },
+     "hours": [
+      [
+       "05:00",
+       "22:00"
+      ]
+     ],
+     "foreign_hours": [
+      [
+       "05:00",
+       "11:00"
+      ]
+     ],
+     "holidays": "apply",
+     "exempt_hologramas": [
+      "exento",
+      "00",
+      "0"
+     ],
+     "saturday_h1": [
+      [
+       1,
+       3,
+       5,
+       7,
+       9
+      ],
+      [
+       0,
+       2,
+       4,
+       6,
+       8
+      ],
+      [
+       1,
+       3,
+       5,
+       7,
+       9
+      ],
+      [
+       0,
+       2,
+       4,
+       6,
+       8
+      ],
+      []
+     ],
+     "notes": [
+      "Engomados: lunes amarillo (5 y 6), martes rosa (7 y 8), miércoles rojo (3 y 4), jueves verde (1 y 2), viernes azul (9 y 0).",
+      "Holograma 1: 1.er y 3.er sábado del mes no circulan placas impares; 2.º y 4.º sábado, pares; el 5.º sábado circulan todos.",
+      "Foráneos sin holograma reconocido: día del engomado, todos los sábados y de lunes a viernes de 5:00 a 11:00. El pase turístico los exime en días normales.",
+      "Placas sin números: se tratan como terminación 0 (engomado azul, par).",
+      "Aplica también en días festivos, salvo aviso de suspensión.",
+      "En contingencia ambiental (Fase I) no circulan todos los holograma 2, foráneos, pase turístico y placas sin números; holograma 1 según paridad del comunicado; 0 y 00 según engomado. Exentos y eléctricos circulan."
+     ]
     }
    ]
   },
@@ -3312,5 +3359,5 @@
    ]
   }
  ],
- "version": 2027010101
+ "version": 2027010201
 }
